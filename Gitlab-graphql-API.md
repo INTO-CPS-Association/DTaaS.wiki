@@ -1,22 +1,24 @@
 ## Fetch list of files and directories
 ```
-{
+query fileslist {
   project(fullPath: "gitlab-org/gitlab-foss") {
     repository {
-      paginatedTree(recursive: true) {
-        nodes {
-          blobs {
-            nodes {
+      tree(recursive: true) {
+        blobs {
+          edges {
+            node {
               type
               name
               path
             }
           }
-          trees {
-            nodes {
+        }
+        trees {
+          edges {
+            node {
               type
-              name
               path
+              name
             }
           }
         }
@@ -25,4 +27,17 @@
   }
 }
 
+query filecontents {
+  project(fullPath: "gitlab-org/gitlab-foss") {
+    repository {
+      blobs(paths: [".codeclimate.yml"]) {
+        nodes {
+          name
+          rawBlob
+          rawTextBlob
+        }
+      }
+    }
+  }
+}
 ```
