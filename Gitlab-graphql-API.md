@@ -41,3 +41,6 @@ query filecontents {
   }
 }
 ```
+
+## References
+1. [gitlab graphql api](https://docs.gitlab.com/ee/api/graphql/reference/index.html), [sample project for queries](https://gitlab.com/gitlab-org/gitlab-foss)
