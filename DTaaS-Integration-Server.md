@@ -22,6 +22,11 @@ Check if the webpage server is up
 ```
 wget localhost:4000
 ```
+If the webpage is not accessible locally, you can go to DTaaS/client folder and do
+```
+nohup serve -s build -l 4000 & disown
+```
+Now check if the react server is up and running by doing `wget localhost:4000`.
 
 Check if the Traefik gateway is up
 ```
