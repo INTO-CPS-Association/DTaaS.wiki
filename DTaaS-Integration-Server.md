@@ -17,6 +17,33 @@ The following applications must be running:
 ## Troubleshooting
 Some of the trouble shooting tips:
 
+#### Can't remember the HTTP login credentials
+You can reset the same by logging into the server. Use SSH to log into the server.
+```
+cd /home/vagrant/DTaaS/servers/config/gateway
+cat auth # you can see the username before colon on the first line
+htpassword auth <username> # change the password
+```
+Restart the Traefik gateway
+```
+docker stop traefik-gateway
+docker rm traefik-gateway
+sudo docker run -d \
+ --name "traefik-gateway" \
+ --network=host -v "$PWD/traefik.yml:/etc/traefik/traefik.yml" \
+ -v "$PWD/auth:/etc/traefik/auth" \
+ -v "$PWD/dynamic:/etc/traefik/dynamic" \
+ -v /var/run/docker.sock:/var/run/docker.sock \
+ traefik:v2.5
+```
+
+If you don't want to restart the Traefik server, you can always try (disclaimer: haven't actually tried this)
+```
+docker stop traefik-gateway
+docker cp auth traefik-gateway:/etc/traefik/auth
+docker start traefik-gateway
+```
+
 #### You can't see the webpage
 Check if the webpage server is up
 ```
