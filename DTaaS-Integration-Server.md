@@ -37,4 +37,5 @@ you should see `traefik-gateway` in running stage. Otherwise, do
 docker start traefik-gateway
 ```
 
-
+### You can't login to the server
+Make sure that you are using `ssh vagrant@foo.com`.
