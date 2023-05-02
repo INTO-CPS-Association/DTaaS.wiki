@@ -88,6 +88,12 @@ query filecontents {
 }
 ```
 
+## Note
+
+Quite a few microservices shall use gitlab graphql schema. It would be better to use gitlab graphql schema and make the code using schema first approach.
+
+Use the [tutorial](https://medium.com/@mrthankyou/how-to-get-a-graphql-schema-28915025de0e) here to get complete gitlab graphql schema from [schema explorer](https://gitlab.com/-/graphql-explorer)
+
 ## References
 1. [gitlab graphql api](https://docs.gitlab.com/ee/api/graphql/reference/index.html), [sample project for queries](https://gitlab.com/gitlab-org/gitlab-foss)
 1. [gitlab REST API for files](https://docs.gitlab.com/ee/api/repository_files.html)
