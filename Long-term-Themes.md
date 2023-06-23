@@ -1,4 +1,4 @@
-# ML Workspace
+## ML Workspace
 * Problems seen so far:
     - the docker container loses network connectivity after three days
     - the terminal tool doesn't seem to have the ability to refresh itself. If there is an issue, the only solution is to close and reopen the terminal from "open tools" drop down of notebook
@@ -7,3 +7,6 @@
     - the library are updated
     - use the slim version of ML workspace images to see if the problems are less
     - to only include Terminal, VS Code, Jupyter Lab, Jupyter Notebook (with required libraries, kernels reinstalled)
+
+## Gitlab
+* The logout on gitlab does not effect the logged in status on the react app. Gitlab does not have the capability to make a webhook call to oauth end points for logging them out.
