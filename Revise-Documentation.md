@@ -1,3 +1,5 @@
+
+## Nick Battle
  
 1. Make the external links open in a new tab/window.
 2. Remove Grafana from the software
@@ -13,3 +15,8 @@
 12. Prioritize seamless install over the examples/support sessions.
  
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
+
+## Other Issues
+
+1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
+2. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
