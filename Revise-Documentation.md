@@ -19,4 +19,5 @@
 ## Other Issues
 
 1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
-2. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
+1. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
+1. Parse plantuml documents into the documentation.
