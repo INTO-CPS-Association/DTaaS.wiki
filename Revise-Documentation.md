@@ -1,11 +1,11 @@
 
 ## Nick Battle
  
-1. Make the external links open in a new tab/window.
-2. Remove Grafana from the software
-3. It is a good idea to have a "brief overview of the software" on the first page. Create a 5-minute or 5-slide overview that is really really simple for the front page. This video should cater to non-technical people. Move the existing presentation, research paper to the developer section and update the video to the latest presentation.
-4. Move the video into the INTO-CPS space, like the PDF.
-5. The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.
+1. ~~Make the external links open in a new tab/window.~~
+2. ~~Remove Grafana from the software.~~ (Since the software really being installed by user, we should be alright with respect to the licensing conditions. Make the grafana an optional install. A warning message needs to be added to `deploy/vagrant/two-machine/services.sh` and `script/grafana.sh` file. This idea can be used for all the services.)
+3. ~~It is a good idea to have a "brief overview of the software" on the first page. Create a 5-minute or 5-slide overview that is really really simple for the front page. This video should cater to non-technical people. Move the existing presentation, research paper to the developer section and update the video to the latest presentation.~~
+4. ~~Move the video into the INTO-CPS space, like the PDF.~~ (multimedia assets moved to [odin server](https://odin.cps.digit.au.dk))
+5. ~~The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.~~(the blocks are actually hiding the irrelevant components on a slide).
 6. There's a typo on the "Production" page: "You can run the Run the Traefik gateway server in both and HTTPS HTTPS mode"
 7. The "Admin" tab is really "Installation", though there may be administrative (post-install) tasks there too. But it leaps into the detail of the installation without explaining that there are multiple stages and different bits of software that need to be installed in stages. This level of description may make sense for members of the development team, but to someone unfamiliar it is very difficult to follow/understand. 
 8. There needs to be an overview of the installation in terms of "we're going to do this, then we're going to do that" so that an unfamiliar user can follow it more easily. Ideally, you need to be able to take a smart (but unfamiliar) person and put them in a room with this website, and have them follow your instructions to install the product. As it stands, I think they would be very confused very quickly.
@@ -15,6 +15,10 @@
 12. Prioritize seamless install over the examples/support sessions.
  
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
+
+## Port changes
+
+Port all the changes from `release-v0.2` branch to `feature/distributed-demo`.
 
 ## Other Issues
 
