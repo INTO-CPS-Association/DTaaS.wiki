@@ -2,7 +2,7 @@
 ## Nick Battle
  
 1. ~~Make the external links open in a new tab/window.~~
-2. ~~Remove Grafana from the software.~~ (Since the software really being installed by user, we should be alright with respect to the licensing conditions. Make the grafana an optional install. A warning message needs to be added to `deploy/vagrant/two-machine/services.sh` and `script/grafana.sh` file. This idea can be used for all the services.)
+2. ~~Remove Grafana from the software.~~ (Since the software is really being installed by user, we should be alright with respect to the licensing conditions. Make the grafana an optional install. A warning message needs to be added to `deploy/vagrant/two-machine/services.sh` and `script/grafana.sh` file. This idea can be used for all the services.)
 3. ~~It is a good idea to have a "brief overview of the software" on the first page. Create a 5-minute or 5-slide overview that is really really simple for the front page. This video should cater to non-technical people. Move the existing presentation, research paper to the developer section and update the video to the latest presentation.~~
 4. ~~Move the video into the INTO-CPS space, like the PDF.~~ (multimedia assets moved to [odin server](https://odin.cps.digit.au.dk))
 5. ~~The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.~~(the blocks are actually hiding the irrelevant components on a slide).
