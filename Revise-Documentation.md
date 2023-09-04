@@ -34,6 +34,72 @@ Port all the changes from `release-v0.2` branch to `feature/distributed-demo`.
 
 ## Other Issues
 
+The instructions and install.sh need to be updated for basepath. All the ml-workspace containers need to have basepath as well.
+
+Fix HTTP queries in User -> Lirary -> Microservice
+
+add notes of E2E testing of lib microservice (under developer documentation)
+
+
+Documentation
+
+  User
+    add documentation for the oauthentication
+    Lib microservice
+      HTTP queries
+    representative network diagrams on all installation and example pages
+    post videos and explanation of examples
+  
+  Admin
+    Guides
+      create a `docs/admin/guides` to add notes on modifications to the standard deployment scenarios. Currently known scenarios:
+      add self-signed / LetsEncrypt certificates
+      add more users
+      add other services
+      link services to local ports using SSH port mappingm
+      admin user with read-write permissions to common/ directory
+      add or remove TLS certificates to gateway
+      hosting the site without SSL certificates
+
+  Examples
+    DTaaS-oriented explanation of examples
+    fault injection and modelswap
+    mass spring damper
+    CPSens demo video
+    demonstrate service usage in DTaaS
+      InfluxDB, Grafana, RabbitMQ, Mosquitto
+
+  Admin
+    cookbook for special situations
+      add more users
+      services
+
+  FAQ
+    - user: download directory from jupyter 
+        - notebook
+          https://cacarer.com/tip/downloading-all-files-in-a-directory-from-a-jupyter-notebook-server/
+        - lab
+          https://stackoverflow.com/questions/61710897/downloads-folder-from-jupyterlab
+          https://stackoverflow.com/questions/43042793/download-all-files-in-a-path-on-jupyter-notebook-server
+
+remove TEST_PATH in docs/admin/servers/lib/LIB-MS.md
+
+deploy/linux
+* Update servers/config/gateway/README.md to include auth in the volume mapping of docker container
+
+Update the servers/config/gateway/README.md for traefik-gateway launch command to use auth.
+```
+docker run -d \
+ --name "traefik-gateway" \
+ --network=host -v "$PWD/traefik.yml:/etc/traefik/traefik.yml" \
+ -v "$PWD/auth:/etc/traefik/auth" \
+ -v "$PWD/dynamic:/etc/traefik/dynamic" \
+ -v /var/run/docker.sock:/var/run/docker.sock \
+ traefik:v2.5
+```
+
+
+
 1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
 1. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
-1. Parse plantuml documents into the documentation.
+1. Parse plantuml documents into the documentation, or change them to use mermaid which can be parsed by mkdocs.
