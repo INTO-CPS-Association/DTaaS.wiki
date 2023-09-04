@@ -14,7 +14,7 @@
 11. The FAQ section question about "Can DTaaS create new DT models" (answer: no) seems at odds with the section under User,/Digital Twins/Create, titled "Create a Digital Twin" and the very first line of the site, "The Digital Twin as a Service (DTaaS) software is useful to create and run digital twins". I think I can see what you mean - DTaaS can only(?) compose models using existing assets, rather than creating assets per-se? But this is something fundamental that ought to be made crystal clear very early on, if true.
     * DTaaS as such doesn't help you create DTs; it loads and runs DTs that you create using tools and services that are available via DTaaS. (DTaaS can help you create DTs only if your DT or DT asset authoring tools can work in user workspace containing terminal / Desktop / Jupyter / VSCode services)
 12. Prioritize seamless install over the examples/support sessions.
-13. The "create" page seemed upside down to me - that is, the downloading of the example was at the end. I would expect the page to start by explaining what the example did (roughly) and then first guiding the user through the example download and installation. Then it would look at the folder hierarchy and explain what was in each part. Then finally it shows them how to run it and find the output. And it should probably link to the lifecycle page somehow, rather than just imply that the example is executed without other steps.
+13. The "create" page seemed upside down - that is, the downloading of the example was at the end. The page should start by explaining what the example did (roughly) and then first guiding the user through the example download and installation. Then it would look at the folder hierarchy and explain what was in each part. Then finally it shows them how to run it and find the output. And it should probably link to the lifecycle page somehow, rather than just imply that the example is executed without other steps.
 14. Update the lifecycle diagram and explanation. Make a "information box" on the lifecycle page saying that user runs commands corresponding to each of the lifecycle phases.
 15. What does DTaaS do?
     1. DTaaS is a web based interface to allow you to invoke various tools related to work you want to perform with one or more DTs. (true)
@@ -22,7 +22,10 @@
     1. DTaaS as such won't help you to install DTs that you get from elsewhere. (true)
     1. DTs are just executables, as far as DTaaS is concerned. There is no "DTaaS" way of doing this or configuring DTs; every one could be different. (true)
     1. DTaaS doesn't help you to run DTs, other than by providing a terminal, though this may have something to do with Jupyter, and it may have something to do with the Execute section on the web service? (DT provides terminal / Desktop / Jupyter / VSCode interfaces to run DTs. The Create / Execute / Analyze sections all point to Jupyter lab. Web interface for these pages is still under development. This needs to be made clear to user on User --> Digital Twins page.)
- 
+16. Convert [the video](https://odin.cps.digit.au.dk/into-cps/dtaas/assets/videos/DTaaS-overview.mkv) into mp4 so that it can play within the browser.
+17. Create a GUI example using the INTO-CPS Toolchain and use it in the short demo.
+18. Remove the opaque feature on the presentation transparencies (DTaaS-overview.pptx).
+
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
 
 ## Port changes
