@@ -40,7 +40,7 @@ Fix HTTP queries in User -> Lirary -> Microservice
 
 add notes of E2E testing of lib microservice (under developer documentation)
 
-
+```txt
 Documentation
 
   User
@@ -89,6 +89,8 @@ deploy/linux
 
 Update the servers/config/gateway/README.md for traefik-gateway launch command to use auth.
 ```
+
+```bash
 docker run -d \
  --name "traefik-gateway" \
  --network=host -v "$PWD/traefik.yml:/etc/traefik/traefik.yml" \
