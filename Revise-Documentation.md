@@ -100,7 +100,21 @@ docker run -d \
  traefik:v2.5
 ```
 
+### Comparison of DT Software Platforms
 
+Qualitative comparison of different DT integration platforms: 
+* H - high performance
+* M - mid performance
+* L - low performance
+
+| DT Platforms | License | DT Development Process | Connectivity | Security | Processing power, performance and Scalability | Data Storage | Visualization | Modeling and Simulation |
+|:---|:---|:---|:---|:---|:---|:---|:---|:---|
+| Microsoft Azure DT | Commercial Cloud | H | H | H | M | H | H | H |
+| AWS IOT Greengrass | Open source commercial | H | H | H | M | H | H | H |
+| Eclipse Ditto | Open source | M |H | M | H | H | L | L |
+
+Adopted by Tanusree Roy from Table 4 and 5 of the following paper.
+Ref: Naseri, F., Gil, S., Barbu, C., Cetkin, E., Yarimca, G., Jensen, A. C., ... & Gomes, C. (2023). Digital twin of electric vehicle battery systems: Comprehensive review of the use cases, requirements, and platforms. Renewable and Sustainable Energy Reviews, 179, 113280.
 
 1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
 1. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
