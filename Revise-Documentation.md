@@ -111,9 +111,14 @@ Qualitative comparison of different DT integration platforms:
 |:---|:---|:---|:---|:---|:---|:---|:---|:---|
 | Microsoft Azure DT | Commercial Cloud | H | H | H | M | H | H | H |
 | AWS IOT Greengrass | Open source commercial | H | H | H | M | H | H | H |
-| Eclipse Ditto | Open source | M |H | M | H | H | L | L |
+| Eclipse Ditto | Open source | M | H | M | H | H | L | L |
+| Asset Administration Shell | Open source | H | H | L | H | M | L | M |
+| PTC Thingworx | Commercial | H | H | H | H | H | M | M |
+| GE Predix | Commercial | M | H | H | M | L | M | L |
+| AU's DTaaS | Open source | H | H | L | L | M | M | M |
 
 Adopted by Tanusree Roy from Table 4 and 5 of the following paper.
+
 Ref: Naseri, F., Gil, S., Barbu, C., Cetkin, E., Yarimca, G., Jensen, A. C., ... & Gomes, C. (2023). Digital twin of electric vehicle battery systems: Comprehensive review of the use cases, requirements, and platforms. Renewable and Sustainable Energy Reviews, 179, 113280.
 
 1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
