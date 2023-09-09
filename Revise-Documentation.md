@@ -33,6 +33,7 @@
 The instructions and install.sh need to be updated for basepath. All the ml-workspace containers need to have basepath as well.
 
 Fix HTTP queries in User -> Lirary -> Microservice
+(Correct the HTTP queries in `docs/user/servers/lib/LIB-MS.md` and in `servers/lib/README.md`.)
 
 add notes of E2E testing of lib microservice (under developer documentation)
 
