@@ -28,10 +28,6 @@
 
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
 
-## Port changes
-
-Port all the changes from `release-v0.2` branch to `feature/distributed-demo`.
-
 ## Other Issues
 
 The instructions and install.sh need to be updated for basepath. All the ml-workspace containers need to have basepath as well.
@@ -104,38 +100,3 @@ docker run -d \
 1. Document basepath installations and possibility of multiple installations. See [issue #88](https://github.com/INTO-CPS-Association/DTaaS/issues/88)
 1. Private and LetsEncrypt installation. Use of code in `ssl/` for installation with self-signed certificates.
 1. Parse plantuml documents into the documentation, or change them to use mermaid which can be parsed by mkdocs.
-
-## FAQ Section
-
-#### Can DTaaS support only the information models (or behavioral models) or some other kind of models?
-The DTaaS as such is agnostic to the kind of models you use. DTaaS can run all kinds of models. This includes behavioral and data models.
-As long as you have models and the matching solvers that can run in Linux OS, you are good to go in DTaaS.
-
-In some cases, models and solvers (tools) are bundled together to form monolithic DTs. The DTaaS does not limit you from running such DTs as well.
-
-DTaaS does not provide dedicated solvers. But if you can install a solver in your workspace, then you don't need the platform to provide one. 
-
-#### All the DT platforms seem to provide different features. Is there a comparison chart?
-
-Here is a qualitative comparison of different DT integration platforms: 
-* H - high performance
-* M - mid performance
-* L - low performance
-
-| DT Platforms | License | DT Development Process | Connectivity | Security | Processing power, performance and Scalability | Data Storage | Visualization | Modeling and Simulation |
-|:---|:---|:---|:---|:---|:---|:---|:---|:---|
-| Microsoft Azure DT | Commercial Cloud | H | H | H | M | H | H | H |
-| AWS IOT Greengrass | Open source commercial | H | H | H | M | H | H | H |
-| Eclipse Ditto | Open source | M | H | M | H | H | L | L |
-| Asset Administration Shell | Open source | H | H | L | H | M | L | M |
-| PTC Thingworx | Commercial | H | H | H | H | H | M | M |
-| GE Predix | Commercial | M | H | H | M | L | M | L |
-| AU's DTaaS | Open source | H | H | L | L | M | M | M |
-
-Adopted by Tanusree Roy from Table 4 and 5 of the following paper.
-
-Ref: Naseri, F., Gil, S., Barbu, C., Cetkin, E., Yarimca, G., Jensen, A. C., ... & Gomes, C. (2023). Digital twin of electric vehicle battery systems: Comprehensive review of the use cases, requirements, and platforms. Renewable and Sustainable Energy Reviews, 179, 113280.
-
-#### All the comparisons between DT platforms seems so confusing. Why?
-The fundamental confusion comes from the fact that different DT platforms (Azure DT, GE Predix) provide different kind of DT capabilities. You can run all kinds of models natively in GE Predix. In fact you can run models even next to (on) PTs using GE Predix. But you cannot natively do that in Azure DT service. You have to do the leg work of integrating with other Azure services or third-party services to get the kind of capabilities that GE Predix natively provides in one interface.
-The takeaway is that we pick horses for the courses.
