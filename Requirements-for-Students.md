@@ -1,6 +1,10 @@
 This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
 
 ## Website frontend for DTaaS Platform
+1. Upgrade all the npm packages
+1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
+1. Add dependabot configuration for the project ([issue #91](https://github.com/INTO-CPS-Association/DTaaS/issues/91))
+1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 
 
 ## Visualization Techniques for Digital Twins
@@ -9,6 +13,7 @@ This is page is written from the software development perspective. Your official
 ## Library (Reusable Assets) Microservice for Digital Twin as a Service Platform
 
 1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104))
+1. Upgrade all the npm packages
 1. Publish npm package ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))
 1. Make the microservice API compliant with Gitlab API.
 1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
