@@ -10,8 +10,8 @@ This is page is written from the software development perspective. Your official
 
 1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104))
 1. Publish npm package ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))
-1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
 1. Make the microservice API compliant with Gitlab API.
+1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
 1. Serve large file upon request.
 1. Integrate traditional file server into the microservice.
 1. Save large files sent by the users.
