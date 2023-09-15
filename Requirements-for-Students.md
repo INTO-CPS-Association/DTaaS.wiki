@@ -1,7 +1,7 @@
 This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
 
 ## Website frontend for DTaaS Platform
-1. Upgrade all the npm packages
+1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
 1. Add dependabot configuration for the project ([issue #91](https://github.com/INTO-CPS-Association/DTaaS/issues/91))
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
