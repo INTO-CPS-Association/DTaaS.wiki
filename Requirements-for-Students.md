@@ -1,9 +1,9 @@
 This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
 
 ## Website frontend for DTaaS Platform
-1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
-    * Contributors: Yassin, Manzoor, Omar
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
+    * Contributors: Emre, Cesar, Toby
+1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
 1. Add dependabot configuration for the project ([issue #91](https://github.com/INTO-CPS-Association/DTaaS/issues/91))
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Make the react website work for single default user without authentication
@@ -32,3 +32,13 @@ This is page is written from the software development perspective. Your official
 1. Serve large file upon request.
 1. Save large files sent by the users.
 1. Integrate traditional file server into the microservice.
+
+## Execution Infrastructure
+
+1. Replace [ml-workspace](https://hub.docker.com/r/mltooling/ml-workspace) with [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) ([issue #107](https://github.com/INTO-CPS-Association/DTaaS/issues/107))
+    * Contributors: Manzoor, Omar and Yassin
+1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
+1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
+1. Benchmark the performance of docker containers
+1. Build docker stacks for different containers needed by the project
+1. Create [vagrant](https://www.vagrantup.com/) virtual machine for the project
