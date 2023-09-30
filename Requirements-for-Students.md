@@ -39,6 +39,7 @@ This is page is written from the software development perspective. Your official
     * Contributors: Manzoor, Omar and Yassin
 1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
 1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
+1. Docker compose for the project - core, services and combined
 1. Benchmark the performance of docker containers
 1. Build docker stacks for different containers needed by the project
 1. Create [vagrant](https://www.vagrantup.com/) virtual machine for the project
