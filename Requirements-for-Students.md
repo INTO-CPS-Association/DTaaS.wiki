@@ -4,7 +4,6 @@ This is page is written from the software development perspective. Your official
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
     * Contributors: Emre, Cesar, Toby
 1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
-1. Add dependabot configuration for the project ([issue #91](https://github.com/INTO-CPS-Association/DTaaS/issues/91))
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Make the react website work for single default user without authentication
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Analyze tab
