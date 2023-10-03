@@ -22,10 +22,8 @@ This is page is written from the software development perspective. Your official
 
 ## Library (Reusable Assets) Microservice for Digital Twin as a Service Platform
 
-1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104))
-    * Contributors: Linda
-1. Upgrade all the npm packages ([issue #109](https://github.com/INTO-CPS-Association/DTaaS/issues/109))
-    * Contributors: Oliver, Mads and Nicklas
+1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104)) - **Completed by Linda**
+1. Upgrade all the npm packages ([issue #109](https://github.com/INTO-CPS-Association/DTaaS/issues/109)) - **Completed by Oliver**
 1. Publish npm package ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))
 1. Make the microservice API compliant with Gitlab API.
 1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
