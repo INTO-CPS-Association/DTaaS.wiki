@@ -28,6 +28,7 @@ This is page is written from the software development perspective. Your official
 1. Publish npm package from github action to github registry. The package need to be published as "@into-cps-association/libms" on github registry.
 1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
     * Contributors: Oliver, Mads and Nicklas
+1. Add libms to .git-hooks.
 1. Make the microservice API compliant with Gitlab API.
 1. Serve large file upon request.
 1. Save large files sent by the users.
