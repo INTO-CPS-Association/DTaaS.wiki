@@ -14,3 +14,5 @@ This page will enable users to manage their digital twins. There's three tabs Cr
 Manage the digital twins associated the user. A digital twin execution can be started and stopped here.
 
 ![Digital Twins](https://odin.cps.digit.au.dk/into-cps/dtaas/assets/client/DT-Execute.png)
+
+Please see the [UI Mocks](DTaaS-UI-Mocks.pdf "UI Mocks") for complete UI mocks.
