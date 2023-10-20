@@ -1,3 +1,6 @@
+## Inspirations
+
+[codimd](https://hackmd.io/c/codimd-documentation/%2Fs%2Fcodimd-documentation), [ubuntu desktop install](https://ubuntu.com/tutorials/install-ubuntu-desktop#1-overview)
 
 ## Nick Battle
  
