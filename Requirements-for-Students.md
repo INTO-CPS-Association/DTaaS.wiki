@@ -24,9 +24,9 @@ This is page is written from the software development perspective. Your official
 
 1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104)) - **Completed by Linda**
 1. Upgrade all the npm packages ([issue #109](https://github.com/INTO-CPS-Association/DTaaS/issues/109)) - **Completed by Oliver, Mads and Nicklas**
-1. Publish npm package on verdaccio/verdaccio private npm registry ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))
-    * Contributors: Linda
+1. Publish npm package on verdaccio/verdaccio private npm registry ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))  - **Completed by Linda and Mads**
 1. Publish npm package from github action to github registry. The package need to be published as "@into-cps-association/libms" on github registry.
+    * Contributors: Linda and Mads
 1. Complete end-to-end tests on github actions. These tests are to be done with Traefik gateway.
     * Contributors: Oliver, Mads and Nicklas
 1. Add .git-hooks for libms, [markdownlint](https://stackoverflow.com/questions/74319856/how-to-handle-wide-markdown-tables-and-line-length-checks-in-pre-commit).
