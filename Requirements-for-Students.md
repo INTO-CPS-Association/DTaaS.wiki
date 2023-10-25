@@ -38,7 +38,7 @@ This is page is written from the software development perspective. Your official
 ## Execution Infrastructure
 
 1. Replace [ml-workspace](https://hub.docker.com/r/mltooling/ml-workspace) with [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) ([issue #107](https://github.com/INTO-CPS-Association/DTaaS/issues/107))
-    * Contributors: Manzoor, Omar and Yassin
+    * Contributors: Manzoor, and Omar
 1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
 1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
 1. Docker compose for the project - core, services and combined
