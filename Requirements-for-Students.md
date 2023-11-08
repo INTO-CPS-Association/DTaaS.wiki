@@ -9,6 +9,7 @@ This is page is written from the software development perspective. Your official
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Execute tab
 1. Validate build/env.js using [ajv](https://ajv.js.org/)
+1. Remove the `playwright` install steps from `yarn build` stage. This playwright related browser install take too many resources.
 
 
 ## Visualization Techniques for Digital Twins
