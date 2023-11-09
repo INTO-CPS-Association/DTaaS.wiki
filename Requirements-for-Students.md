@@ -26,16 +26,16 @@ This is page is written from the software development perspective. Your official
 1. Document HTTP queries ([issue #104](https://github.com/INTO-CPS-Association/DTaaS/issues/104)) - **Completed by Linda**
 1. Upgrade all the npm packages ([issue #109](https://github.com/INTO-CPS-Association/DTaaS/issues/109)) - **Completed by Oliver, Mads and Nicklas**
 1. Publish npm package on verdaccio/verdaccio private npm registry ([issue #106](https://github.com/INTO-CPS-Association/DTaaS/issues/106))  - **Completed by Linda and Mads**
-1. Publish npm package from github action to github registry. The package need to be published as "@into-cps-association/libms" on github registry. ([issue #217](https://github.com/INTO-CPS-Association/DTaaS/issues/217)) - Completed by Linda and Mads**
+1. Publish npm package from github action to github registry. The package need to be published as "@into-cps-association/libms" on github registry. ([issue #217](https://github.com/INTO-CPS-Association/DTaaS/issues/217)) - **Completed by Linda and Mads**
 1. Complete end-to-end tests on github actions. ([issue #218](https://github.com/INTO-CPS-Association/DTaaS/issues/218))
     * Contributors: Oliver and Nicklas
 1. Add .git-hooks for libms, [markdownlint](https://stackoverflow.com/questions/74319856/how-to-handle-wide-markdown-tables-and-line-length-checks-in-pre-commit). Remember to fix [issue #111](https://github.com/INTO-CPS-Association/DTaaS/issues/111)
     * Contributors: Linda and Mads
+1. Integrate traditional file server into the microservice.
 1. Make the microservice API compliant with Gitlab API.
 1. Serve large file upon request.
 1. Save large files sent by the users.
 1. Complete end-to-end tests with traefik on github actions.
-1. Integrate traditional file server into the microservice.
 
 ## Execution Infrastructure
 
