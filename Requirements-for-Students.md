@@ -3,13 +3,14 @@ This is page is written from the software development perspective. Your official
 ## Website frontend for DTaaS Platform
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
     * Contributors: Emre and Cesar
+1. Remove the `playwright` install steps from `yarn build` stage. This playwright related browser install take too many resources.
+    * Contributors: Emre and Cesar
 1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
 1. Make the react website work for single default user without authentication
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Execute tab
 1. Validate build/env.js using [ajv](https://ajv.js.org/)
-1. Remove the `playwright` install steps from `yarn build` stage. This playwright related browser install take too many resources.
 
 
 ## Visualization Techniques for Digital Twins
