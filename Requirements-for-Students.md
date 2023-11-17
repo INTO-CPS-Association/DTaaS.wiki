@@ -3,7 +3,7 @@ This is page is written from the software development perspective. Your official
 ## Website frontend for DTaaS Platform
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
     * Contributors: Emre and Cesar
-1. Remove the `playwright` install steps from `yarn build` stage. This playwright related browser install take too many resources.
+1. Create react website package step ([issue #277](https://github.com/INTO-CPS-Association/DTaaS/issues/277))
     * Contributors: Emre and Cesar
 1. Upgrade all the npm packages  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
 1. Make the react website work for single default user without authentication
