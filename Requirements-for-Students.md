@@ -39,14 +39,3 @@ This is page is written from the software development perspective. Your official
 1. Serve large file upon request.
 1. Save large files sent by the users.
 1. Complete end-to-end tests with traefik on github actions.
-
-## Execution Infrastructure
-
-1. Replace [ml-workspace](https://hub.docker.com/r/mltooling/ml-workspace) with [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) ([issue #107](https://github.com/INTO-CPS-Association/DTaaS/issues/107))
-    * Contributors: Manzoor, and Omar
-1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
-1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
-1. Docker compose for the project - core, services and combined
-1. Benchmark the performance of docker containers
-1. Build docker stacks for different containers needed by the project
-1. Create [vagrant](https://www.vagrantup.com/) virtual machine for the project
