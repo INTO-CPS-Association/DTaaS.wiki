@@ -1,4 +1,3 @@
-1. Traefik v2.10 does not restart on reboot [issue 256](https://github.com/INTO-CPS-Association/DTaaS/issues/256)
 1. Run DTaaS with localhost domain name [issue 301](https://github.com/INTO-CPS-Association/DTaaS/issues/301)
 1. use published packages in install scripts [issue 302](https://github.com/INTO-CPS-Association/DTaaS/issues/302)
 1. update yarn install scripts in install scripts [issue 295](https://github.com/INTO-CPS-Association/DTaaS/issues/295)
