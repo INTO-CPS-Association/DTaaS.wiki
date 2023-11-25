@@ -1,7 +1,7 @@
-1. use published packages in install scripts [issue 302](https://github.com/INTO-CPS-Association/DTaaS/issues/302)
-1. update yarn install scripts in install scripts [issue 295](https://github.com/INTO-CPS-Association/DTaaS/issues/295)
 1. Traefik v2.10 does not restart on reboot [issue 256](https://github.com/INTO-CPS-Association/DTaaS/issues/256)
 1. Run DTaaS with localhost domain name [issue 301](https://github.com/INTO-CPS-Association/DTaaS/issues/301)
+1. use published packages in install scripts [issue 302](https://github.com/INTO-CPS-Association/DTaaS/issues/302)
+1. update yarn install scripts in install scripts [issue 295](https://github.com/INTO-CPS-Association/DTaaS/issues/295)
 1. Add HTTPS to standard installation setup [issue 303](https://github.com/INTO-CPS-Association/DTaaS/issues/303)
 1. Docker compose for the project - core, services and combined
 1. Create one docker container for React website, library microservice for each release
