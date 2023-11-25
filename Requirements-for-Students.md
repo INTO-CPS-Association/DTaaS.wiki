@@ -34,6 +34,7 @@ This is page is written from the software development perspective. Your official
     * Contributors: Oliver and Nicklas
 1. Add .git-hooks for libms, [markdownlint](https://stackoverflow.com/questions/74319856/how-to-handle-wide-markdown-tables-and-line-length-checks-in-pre-commit). Remember to fix [issue #111](https://github.com/INTO-CPS-Association/DTaaS/issues/111)
     * Contributors: Linda and Mads
+1. Make sure that the gitlab mode works for library microservice.
 1. Integrate traditional file server into the microservice using [cloudcmd](https://cloudcmd.io/)
 1. Make the microservice API compliant with Gitlab API.
 1. Serve large file upon request.
