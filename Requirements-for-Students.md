@@ -1,11 +1,11 @@
 This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
 
 ## Website frontend for DTaaS Platform
-1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98))
-    * Contributors: Emre and Cesar
+1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98)) - **Completed by Emre and Cesar**
 1. Create react website package step ([issue #277](https://github.com/INTO-CPS-Association/DTaaS/issues/277))
     * Contributors: Emre and Cesar
 1. Upgrade all the npm packages.  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108))
+    * Contributors: Caroline and Stella
 1. Make the yarn commands cross-platform. ([issue #298](https://github.com/INTO-CPS-Association/DTaaS/issues/298))
 1. Remove terminal icon from Workbench page.
 1. Make the react website work for single default user without authentication
