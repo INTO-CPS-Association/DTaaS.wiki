@@ -34,8 +34,11 @@ This is page is written from the software development perspective. Your official
 1. Complete end-to-end tests on github actions. ([issue #218](https://github.com/INTO-CPS-Association/DTaaS/issues/218))
     * Contributors: Oliver and Nicklas
 1. Make sure that the gitlab mode works for library microservice.
+    * Contributors: Oliver and Nicklas
 1. Integrate traditional file server into the microservice using [cloudcmd](https://cloudcmd.io/)
+    * Contributors: Oliver and Nicklas
+1. Save large files sent by the users.
+    * Contributors: Linda and Mads
 1. Make the microservice API compliant with Gitlab API.
 1. Serve large file upon request.
-1. Save large files sent by the users.
 1. Complete end-to-end tests with traefik on github actions.
