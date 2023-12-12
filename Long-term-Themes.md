@@ -1,3 +1,15 @@
+## Target Features by 1-Nov-2024
+
+1. OAuth protection for all components in complete DTaaS installation.
+1. JWT-based authentication for all microservices when run in standalone mode.
+1. Ansible playbooks for installation.
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
+1. Fully functional DT Runner.
+1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC.
+1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
+1. Complete code coverage for tests. Feature tests at the top-level of the application.
+1. Ten examples of different application domains. Five different tutorials based on these examples.
+
 ## ML Workspace
 
 * Problems seen so far:
