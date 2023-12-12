@@ -5,7 +5,7 @@
 1. Ansible playbooks for installation.
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
 1. Fully functional DT Runner.
-1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC.
+1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Feature compplete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
