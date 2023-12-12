@@ -16,13 +16,19 @@ This is page is written from the software development perspective. Your official
 
 
 ## Visualization Techniques for Digital Twins
-1. Create sample notebook ([issue #99](https://github.com/INTO-CPS-Association/DTaaS/issues/99))
-    * Contributors: Yohan and Ramon
-1. Create charts with two y-axes for the same sample data
-1. Export these plots to disk in png and pdf format
-1. Show an editable table in the notebook
-1. Export the notebook as html. (These html files will be displayed in website frontend)
-1. Setup an execution script for auto running the notebook
+
+Contributors: Yohan and Ramon
+
+1. Completed tasks
+    1. Create sample notebook ([issue #99](https://github.com/INTO-CPS-Association/DTaaS/issues/99))
+    1. Export these plots to disk in png and pdf format
+    1. Create line plot, subplot, categorical plot and box plot
+
+1. Incomplete tasks
+    1. Show an editable table in the notebook
+    1. Create charts with two y-axes for the same sample data
+    1. Export the notebook as html. (These html files will be displayed in website frontend)
+    1. Setup an execution script for auto running the notebook
 
 ## Library (Reusable Assets) Microservice for Digital Twin as a Service Platform
 
