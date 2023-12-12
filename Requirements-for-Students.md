@@ -3,8 +3,7 @@ This is page is written from the software development perspective. Your official
 ## Website frontend for DTaaS Platform
 1. Update the library page with tabs ([issue #98](https://github.com/INTO-CPS-Association/DTaaS/issues/98)) - **Completed by Emre and Cesar**
 1. Upgrade all the npm packages.  ([issue #108](https://github.com/INTO-CPS-Association/DTaaS/issues/108)) - **Completed by Caroline and Stella**
-1. Create react website package step ([issue #277](https://github.com/INTO-CPS-Association/DTaaS/issues/277))
-    * Contributors: Emre and Cesar
+1. Create react website package step ([issue #277](https://github.com/INTO-CPS-Association/DTaaS/issues/277)) - **Completed by Emre and Cesar**
 1. Make the yarn commands cross-platform. ([issue #298](https://github.com/INTO-CPS-Association/DTaaS/issues/298))
     * Contributors: Caroline and Stella
 1. Remove terminal icon from Workbench page.
