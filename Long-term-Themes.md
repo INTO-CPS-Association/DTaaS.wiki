@@ -10,6 +10,7 @@
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Ten examples of different application domains. Five different tutorials based on these examples.
+1. Use port access feature of ml-workspace to provide access to different DT Runners running in user workspace.
 
 ## ML Workspace
 
