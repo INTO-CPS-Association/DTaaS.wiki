@@ -21,18 +21,18 @@ Based on feedback from Nick Battle
 1. There's a typo on the "Admin/Host Install/Production" page: "You can run the Run the Traefik gateway server in both and HTTPS HTTPS mode"
 1. The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.(**the blocks are actually hiding the irrelevant components on a slide**).
 1. Convert the videos into mp4 so that it can play within the browser.
-
-### TODO
-
-1. Prioritize seamless install over the examples/support sessions.
-1. Update the lifecycle diagram and explanation. Make a "information box" on the lifecycle page saying that user runs commands corresponding to each of the lifecycle phases.
-1. Remove the opaque feature on the presentation transparencies (DTaaS-overview.pptx).
 1. What does DTaaS do? (**TO FAQ**)
     1. DTaaS is a web based interface to allow you to invoke various tools related to work you want to perform with one or more DTs. (true)
     1. DTaaS as such doesn't help you create DTs; it loads and runs DTs that you create using tools and services that are available via DTaaS. (DTaaS can help you create DTs only if your DT or DT asset authoring tools can work in user workspace containing terminal / Desktop / Jupyter / VSCode services)
     1. DTaaS as such won't help you to install DTs that you get from elsewhere. (true)
     1. DTs are just executables, as far as DTaaS is concerned. There is no "DTaaS" way of doing this or configuring DTs; every one could be different. (true)
     1. DTaaS doesn't help you to run DTs, other than by providing a terminal, though this may have something to do with Jupyter, and it may have something to do with the Execute section on the web service? (DT provides terminal / Desktop / Jupyter / VSCode interfaces to run DTs. The Create / Execute / Analyze sections all point to Jupyter lab. Web interface for these pages is still under development. This needs to be made clear to user on User --> Digital Twins page.)
+
+### TODO
+
+1. Prioritize seamless install over the examples/support sessions.
+1. Update the lifecycle diagram and explanation. Make a "information box" on the lifecycle page saying that user runs commands corresponding to each of the lifecycle phases.
+1. Remove the opaque feature on the presentation transparencies (DTaaS-overview.pptx).
 1. A warning message needs to be added to `deploy/services/services.js`. This idea can be used for all the services.
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
 
