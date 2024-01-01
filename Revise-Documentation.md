@@ -48,8 +48,6 @@ Documentation
 
   User
   Examples
-    drobotti_rmqfmu
-    three-tank
     flex-cell
     incubator with mock PT
     GUI example using the INTO-CPS Toolchain
@@ -58,21 +56,12 @@ Documentation
       InfluxDB, Grafana, RabbitMQ, Mosquitto
 
     Other Examples
-        CPSens demo video
         EV Battery
   
   Admin
     Cookbook
-      create a `docs/admin/cookbook` to add notes on modifications to the standard deployment scenarios. Currently known scenarios:
-      add basepath
       add self-signed / LetsEncrypt certificates. Use of code in ssl/ for installation with self-signed certificates.
-      add more users
-      add other services
-      link services to local ports using SSH port mappingm
-      admin user with read-write permissions to common/ directory
       add or remove TLS certificates to gateway
-      hosting the site without SSL certificates
-
 
   FAQ
     - user: download directory from jupyter 
