@@ -53,7 +53,7 @@ Documentation
     GUI example using the INTO-CPS Toolchain
 
     demonstrate service usage in DTaaS
-      InfluxDB, Grafana, RabbitMQ, Mosquitto
+      InfluxDB, Grafana, Mosquitto
 
     Other Examples
         EV Battery
