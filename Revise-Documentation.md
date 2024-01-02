@@ -19,7 +19,6 @@ Based on feedback from Nick Battle
 1. The "create" page seemed upside down - that is, the downloading of the example was at the end. The page should start by explaining what the example did (roughly) and then first guiding the user through the example download and installation. Then it would look at the folder hierarchy and explain what was in each part. Then finally it shows them how to run it and find the output. And it should probably link to the lifecycle page somehow, rather than just imply that the example is executed without other steps. (**There is an example immediately following the create page and there are dedicated examples pages. Please check the updates and let me know of potential improvements.**)
 1. Move the videos and pdfs into the INTO-CPS space.
 1. There's a typo on the "Admin/Host Install/Production" page: "You can run the Run the Traefik gateway server in both and HTTPS HTTPS mode"
-1. The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.(**the blocks are actually hiding the irrelevant components on a slide**).
 1. Convert the videos into mp4 so that it can play within the browser.
 1. What does DTaaS do? (**TO FAQ**)
     1. DTaaS is a web based interface to allow you to invoke various tools related to work you want to perform with one or more DTs. (true)
@@ -31,8 +30,9 @@ Based on feedback from Nick Battle
 
 ### TODO
 
-1. Prioritize seamless install over the examples/support sessions.
+1. The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.(**the blocks are actually hiding the irrelevant components on a slide**).
 1. Remove the opaque feature on the presentation transparencies (DTaaS-overview.pptx).
+1. Prioritize seamless install over the examples/support sessions.
 1. A warning message needs to be added to `deploy/services/services.js`. This idea can be used for all the services.
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
 
