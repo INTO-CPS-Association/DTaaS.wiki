@@ -7,6 +7,9 @@ This is page is written from the software development perspective. Your official
 1. Make the yarn commands cross-platform. ([issue #298](https://github.com/INTO-CPS-Association/DTaaS/issues/298))
     * Contributors: Caroline and Stella
 1. Remove terminal icon from Workbench page
+1. publish npm package
+1. Verify and automate playwright tests (use on-premise gitlab instance)
+1. Make sure that the playwright results can be parsed by codecov
 1. Add logger
 1. Update profile based on OAuth details
 1. Reuse the state upon page refresh in the same tab or a different tab
@@ -15,6 +18,7 @@ This is page is written from the software development perspective. Your official
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Execute tab
+1. A working OAuth server to be for the project. Useful for tests of client and traefik-forward auth
 1. Validate build/env.js using [ajv](https://ajv.js.org/)
 
 
@@ -52,3 +56,13 @@ Contributors: Yohan and Ramon
     * Contributors: Linda and Mads
 1. Make the microservice API compliant with Gitlab API.
 1. Complete end-to-end tests with traefik on github actions.
+
+
+## Execution Infrastructure
+
+1. Docker compose for the project - core, services and combined
+1. Create [vagrant](https://www.vagrantup.com/) virtual machine for the project
+1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
+1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
+1. Benchmark the performance of docker containers
+1. Build docker stacks for different containers needed by the project
