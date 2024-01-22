@@ -28,12 +28,13 @@ Based on feedback from Nick Battle
     1. DTaaS doesn't help you to run DTs, other than by providing a terminal, though this may have something to do with Jupyter, and it may have something to do with the Execute section on the web service? (DT provides terminal / Desktop / Jupyter / VSCode interfaces to run DTs. The Create / Execute / Analyze sections all point to Jupyter lab. Web interface for these pages is still under development. This needs to be made clear to user on User --> Digital Twins page.)
 1. Update the lifecycle diagram and explanation. Make a "information box" on the lifecycle page saying that user runs commands corresponding to each of the lifecycle phases.
 1. Prioritize seamless install over the examples/support sessions. (**As far as I know, we have cut down the installation complexity by half and are working towards complete dockerization of the application with just three configuration files. We are not completely there yet but are moving in the right direction I hope**).
+1. A warning message needs to be added to `deploy/services/services.js`. This idea can be used for all the services. --> A [list of third-party software](https://into-cps-association.github.io/DTaaS/development/third-party.html) and their licenses has been compiled into the documentation.
 
 ### TODO
 
 1. The PDF export (I'm guessing from a pptx?) seems to have problems with some of the transparencies - there are blocks of colour that highlight certain subsets of diagrams, but the transparency isn't sufficient to see through them.(**the blocks are actually hiding the irrelevant components on a slide**).
 1. Remove the opaque feature on the presentation transparencies (DTaaS-overview.pptx).
-1. A warning message needs to be added to `deploy/services/services.js`. This idea can be used for all the services.
+
 **Keep thinking about that smart guy who doesn't know much, but has to use this site to get up and running. Make your user's lives as simple as possible. If we can keep him happy, we've done a good job :-)**
 
 
