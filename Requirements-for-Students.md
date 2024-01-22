@@ -7,14 +7,14 @@ This is page is written from the software development perspective. Your official
 1. Make the yarn commands cross-platform. ([issue #298](https://github.com/INTO-CPS-Association/DTaaS/issues/298))
     * Contributors: Caroline and Stella
 1. Remove terminal icon from Workbench page
+1. Update profile based on OAuth details
+1. Add logger
+1. Make the react website work for single default user without authentication
+1. Reuse the state upon page refresh in the same tab or a different tab
 1. publish npm package
 1. Verify and automate playwright tests (use on-premise gitlab instance)
 1. Make sure that the playwright results can be parsed by codecov
-1. Add logger
-1. Update profile based on OAuth details
-1. Reuse the state upon page refresh in the same tab or a different tab
 1. DT -> Analysis page: use asset-cart code to show display of twins. Have three buttons: README, more. When more is clicked, files show up on side panel and a preview iframe shows up on the right. Any selected file shows up on the right.
-1. Make the react website work for single default user without authentication
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Analyze tab
 1. Integrate the components created in [asset-cart](https://github.com/INTO-CPS-Association/DTaaS/tree/asset-cart) with the Digital Twins -> Execute tab
