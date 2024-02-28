@@ -2,10 +2,12 @@
 
 1. OAuth protection for all components in complete DTaaS installation.
 1. Fully functional DT Runner.
+1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. JWT-based authentication for all microservices when run in standalone mode.
 1. Ansible playbooks for installation.
+    1. Not needed for installation if only docker compose files are given.
+    1. Can replace the installation scripts of development environments though.
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
-1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
@@ -23,6 +25,7 @@
     - the terminal tool doesn't seem to have the ability to refresh itself. If there is an issue, the only solution is to close and reopen the terminal from "open tools" drop down of notebook
     - terminal app does not show at all after some time: terminal always comes if it is open from drop-down menu of Jupyter Notebook, but not as a direct link.
 * ml-workspace-minimal only slows down after ten days or so.
+    * The completed processes within docker containers become zombies (defunct state). This is because of the absence of init service within docker containers which usually cleans up the zombie process.
 
 ## Gitlab
 
