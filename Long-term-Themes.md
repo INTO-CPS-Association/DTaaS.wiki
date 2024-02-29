@@ -2,7 +2,7 @@
 
 1. OAuth protection for all components in complete DTaaS installation.
 1. Fully functional DT Runner.
-1. Kazam Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
+1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. JWT-based authentication for all microservices when run in standalone mode.
 1. Ansible playbooks for installation.
     1. Not needed for installation if only docker compose files are given.
@@ -26,6 +26,7 @@
     - terminal app does not show at all after some time: terminal always comes if it is open from drop-down menu of Jupyter Notebook, but not as a direct link.
 * ml-workspace-minimal only slows down after ten days or so.
     * The completed processes within docker containers become zombies (defunct state). This is because of the absence of init service within docker containers which usually cleans up the zombie process.
+* Tools that must run in the new container are: [Prosys OPC-UA server](https://www.prosysopc.com/opcua/apps/JavaServer/dist/5.4.6-148/prosys-opc-ua-simulation-server-linux-x64-5.4.6-148.sh), GNU Octave 8.4
 
 ## Gitlab
 
