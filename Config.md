@@ -33,7 +33,12 @@ email = "username2@gitlab.foo.com"
 
 [users.username3]
 email = "username3@gitlab.foo.com"
+
+[client.web]
+config = "/home/dtaas/app/config/client/env.local.js"
 ```
+
+Goal is to generate the following files from the single config file given above
 
 ### Docker compose
 
