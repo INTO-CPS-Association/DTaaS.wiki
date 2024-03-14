@@ -15,8 +15,25 @@ git-repo = "https://github.com/into-cps-association/DTaaS.git"
 path = "/home/dtaas/app"
 install-mode = "" # Three possibilities - local,trial,prod
 url = "http://localhost" # HTTPS and IP address are also valid
-basename = "bar" #path suffix to url, ex: http://localhost/bar 
+basename = "bar" #path suffix to url, ex: http://localhost/bar
+
+[users]
+
+# matching user info must present in this config file
+add = ["username1","username2"] 
+remove = ["username3"]
+
+[users.username1]
+email = "username1@gitlab.foo.com"
+
+[users.username2]
+email = "username2@gitlab.foo.com"
+
+[users.username3]
+email = "username3@gitlab.foo.com"
 ```
+
+### Traefik forward-auth
 
 ### Client
 
