@@ -2,6 +2,8 @@
 
 ### CLI
 
+**filename**: `dtaas.toml`
+
 ```toml
 # This is the config for DTaaS CLI
 
@@ -33,11 +35,21 @@ email = "username2@gitlab.foo.com"
 email = "username3@gitlab.foo.com"
 ```
 
+### Docker compose
+
+**filename**: any but preferably `.env`
+
 ### Traefik forward-auth
+
+**filename**: any but preferably `conf.<xxxx>`
 
 ### Client
 
+**filename**: `env.js`
+
 ### Lib MS
+
+**filename**: any but preferably `.env`
 
 ### Runner
 
