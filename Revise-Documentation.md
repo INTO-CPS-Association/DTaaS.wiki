@@ -25,6 +25,7 @@ Based on feedback from Nick Battle
 1. In the FAQ sections, try to put the basic questions at the top of the section and the more complicated ones lower down. For example in the Communications section, the last question about protocols should be first and the first, which is a more complex point about usage, would go lower.
 1. I was expecting the Bugs page to have a link to a system where, as a user, I could raise a new bug - like the GitHub issues, if that is what you want Users to do. But there isn't one. So how do users raise bugs?
 1. I tried playing with the search function, which is quite strange. I tried looking for the "Yes, you are right" FAQ answer, but it seems to have problems with multi-word queries. Are there any search settings that can improve this?
+1. Make a clear difference between Admin/Install, User/Overview and Developers/Bugs information.
 
 
 ## Developer Notes
