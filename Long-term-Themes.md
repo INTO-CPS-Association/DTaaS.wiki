@@ -1,18 +1,16 @@
 ## Target Features by 1-Nov-2024
 
-1. OAuth protection for all components in complete DTaaS installation.
 1. Fully functional DT Runner.
+1. Ten examples of different application domains. Five different tutorials based on these examples.
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. JWT-based authentication for all microservices when run in standalone mode.
-1. Ansible playbooks for installation.
-    1. Not needed for installation if only docker compose files are given.
-    1. Can replace the installation scripts of development environments though.
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
-1. Ten examples of different application domains. Five different tutorials based on these examples.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
+1. ~~OAuth protection for all components in complete DTaaS installation.~~ (done)
+1. ~~docker compose for both developers and users.~~ (done)
 
 ## ML Workspace
 
