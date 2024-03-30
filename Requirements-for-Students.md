@@ -2,7 +2,6 @@ This is page is written from the software development perspective. Your official
 
 ## Website frontend for DTaaS Platform
 
-1. publish npm package
 1. Add logger
 1. Update profile based on OAuth details
 1. A working OAuth server to be for the project. Useful for tests of client and traefik-forward auth
