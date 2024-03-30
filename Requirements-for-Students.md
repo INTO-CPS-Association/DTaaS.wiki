@@ -4,7 +4,7 @@ This is page is written from the software development perspective. Your official
 
 1. Add logger
 1. Update profile based on OAuth details
-1. A working OAuth server to be for the project. Useful for tests of client and traefik-forward auth
+1. A working OAuth server to be for the project. Useful for tests of client and traefik-forward auth. Use either [node-oidc-provider](https://github.com/panva/node-oidc-provider) or Python [authlib](https://github.com/lepture/authlib)
 1. Reuse the state upon page refresh in the same tab or a different tab
 1. Verify and automate playwright tests (use on-premise gitlab instance)
 1. Make sure that the playwright results can be parsed by codecov
