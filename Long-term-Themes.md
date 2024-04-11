@@ -41,3 +41,7 @@
 ## Documentation
 
 * The markdown to html is good, but not markdown to html to pdf. The mathematical expressions are missing from the pdf documentation. The notices/warnings/tips etc. are not rendered correctly as well.
+
+## Other priorities
+
+* Integrate **Thingsboard** and **thingsboard-gateway** into the DTaaS. Prefer these two over Eclipse Ditto / Hono.
