@@ -1,11 +1,12 @@
 ## Target Features by 1-Nov-2024
 
-1. Fully functional DT Runner.
+1. Fully functional runner server and client packages.
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
 1. JWT-based authentication for lib and runner microservices when run in standalone mode.
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
+1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. ~~OAuth protection for all components in complete DTaaS installation.~~ (done)
@@ -35,12 +36,19 @@
 
 * Secure folders for all user folders. Generate security keys and use them to encrypt user folders on the server. Only users with their keys can see the files but no one else can.
 * Provide SSH access to user workspaces. Users can complete the development on their desktops and then push assets to user workspace (use TCP proxy servers - HA Proxy or Traefik)
-1. Use port access feature of ml-workspace to provide access to different DT Runners running in user workspace.
-
+* Use port access feature of ml-workspace to provide access to different DT Runners running in user workspace.
+* Create skeleton OAuth server (using authentik) for setting up authentication server to be used for 1) tests and 2) simpler local installation scenarios
 
 ## Documentation
 
 * The markdown to html is good, but not markdown to html to pdf. The mathematical expressions are missing from the pdf documentation. The notices/warnings/tips etc. are not rendered correctly as well.
+
+## Installation
+
+* Complete application released as
+    * docker compose
+    * Kubernetes Helm Chart
+* All installation managed through the python package
 
 ## Other priorities
 
