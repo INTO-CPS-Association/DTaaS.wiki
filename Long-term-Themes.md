@@ -3,6 +3,7 @@
 1. Fully functional runner server and client packages.
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
 1. JWT-based authentication for lib and runner microservices when run in standalone mode.
+1. Fix all bugs and make all packages cross-platform
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
