@@ -1,3 +1,5 @@
+Note: Take design inspiration from and potentially reuse [open MCT](https://github.com/nasa/openmct) from NASA.
+
 # /Library
 
 This page will be where the user can select the components needed for their digital twin. There's 5 categories, functions, models, tools, data and digital twins.
