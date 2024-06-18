@@ -16,16 +16,16 @@ Based on feedback from Nick Battle
 1. The Admin/Guide entries for creating users and services are labelled "New User" and "New Service". With users especially, this implies the section would be useful to someone new to the platform - a new user. Perhaps it's clearer to call these two "Add User" and "Add Service"? (**Done**)
 1. With the FAQ, it's great to see that you've added a lot of my suggestions to clarify what it can/can't do. But if you want to contrast what it does and doesn't do in one FAQ entry, it's best to say what it can/does do first and then add a "however, note that..." afterwards. If you put the negative first, it makes it read in a "mostly negative" sense, which isn't encouraging for people :-) (**positive and negative points split into two questions**)
 1. In the FAQ sections, try to put the basic questions at the top of the section and the more complicated ones lower down. For example in the Communications section, the last question about protocols should be first and the first, which is a more complex point about usage, would go lower. (**questions have been rearranged on FAQ page**)
+1. I don't think the Key Performance Indicators FAQ entry are really performance indicators; they are minimum or typical system requirements? (**removed**)
+1. I was expecting the Bugs page to have a link to a system where, as a user, I could raise a new bug - like the GitHub issues, if that is what you want Users to do. But there isn't one. So how do users raise bugs? (**added a link to issues page**)
+1. I tried playing with the search function, which is quite strange. I tried looking for the "Yes, you are right" FAQ answer, but it seems to have problems with multi-word queries. Are there any search settings that can improve this? (**unfortunately not. The search function is based on [lunrjs](https://lunrjs.com/) which can only do single word search**)
+1. The licensing FAQ entry says, "The licensed software are not available on the software platform". Not sure what this means. It definitely should be "Licensed software is not..." but you have also said that it uses open source licensed software elsewhere. Perhaps you are talking about proprietary licences? Anyway... needs correcting and clarifying. (**sentence rewritten**)
+1. The "Developer" tab says "This guide is to help developers get familiar with the project." I think you are talking about developers working on the DTaaS project itself as opposed to users of the platform? That's Okay, but it may be a little confusing to mix the two at the top level. Perhaps consider moving "Developer" under the "Bugs", to make it clear that you're aiming at developers who work on DTaaS related software, not developers who work with DT models. (**rewritten those sentences to identify the target audience**)
+1. Make a clear difference between Admin/Install, User/Overview and Developers/Bugs information. (**rearranged and renamed the structure of help pages**)
+1. The FAQ entry that says, "Yes, you are right" is inverted (the answer is the question) :-) Given the other FAQ answers, I'm not sure this one adds much? (**question and answer have been rewritten**)
 
 ### TODO
 
-1. The "Developer" tab says "This guide is to help developers get familiar with the project." I think you are talking about developers working on the DTaaS project itself as opposed to users of the platform? That's Okay, but it may be a little confusing to mix the two at the top level. Perhaps consider moving "Developer" under the "Bugs", to make it clear that you're aiming at developers who work on DTaaS related software, not developers who work with DT models.
-1. I don't think the Key Performance Indicators FAQ entry are really performance indicators; they are minimum or typical system requirements?
-1. The licensing FAQ entry says, "The licensed software are not available on the software platform". Not sure what this means. It definitely should be "Licensed software is not..." but you have also said that it uses open source licensed software elsewhere. Perhaps you are talking about proprietary licences? Anyway... needs correcting and clarifying.
-1. The FAQ entry that says, "Yes, you are right" is inverted (the answer is the question) :-) Given the other FAQ answers, I'm not sure this one adds much?
-1. I was expecting the Bugs page to have a link to a system where, as a user, I could raise a new bug - like the GitHub issues, if that is what you want Users to do. But there isn't one. So how do users raise bugs?
-1. I tried playing with the search function, which is quite strange. I tried looking for the "Yes, you are right" FAQ answer, but it seems to have problems with multi-word queries. Are there any search settings that can improve this?
-1. Make a clear difference between Admin/Install, User/Overview and Developers/Bugs information.
 
 
 ## Developer Notes
@@ -39,15 +39,8 @@ Documentation
 
   User
   Examples
-    incubator with mock PT
-    GUI example using the INTO-CPS Toolchain
+    GUI examples + MQTT from CPSENS
 
-    demonstrate service usage in DTaaS
-      InfluxDB, Grafana, Mosquitto
-
-    Other Examples
-        Runtime Verification Examples
-  
   Admin
     Cookbook
       add self-signed / LetsEncrypt certificates. Use of code in ssl/ for installation with self-signed certificates.
