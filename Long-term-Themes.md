@@ -28,6 +28,7 @@
     * The completed processes within docker containers become zombies (defunct state). This is because of the absence of init service within docker containers which usually cleans up the zombie process.
 * Tools that must run in the new container are: [Prosys OPC-UA server](https://www.prosysopc.com/opcua/apps/JavaServer/dist/5.4.6-148/prosys-opc-ua-simulation-server-linux-x64-5.4.6-148.sh), GNU Octave 8.4
 * Add Jupyter debuggers and most useful VSCode server extensions in the docker image
+* Build docker stacks for different workspace container images needed by the users
 
 ## Gitlab
 
