@@ -1,12 +1,11 @@
-1. Run DTaaS with localhost domain name [issue 301](https://github.com/INTO-CPS-Association/DTaaS/issues/301)
-1. use published packages in install scripts [issue 302](https://github.com/INTO-CPS-Association/DTaaS/issues/302)
-1. update yarn install scripts in install scripts [issue 295](https://github.com/INTO-CPS-Association/DTaaS/issues/295)
-1. Add HTTPS to standard installation setup [issue 303](https://github.com/INTO-CPS-Association/DTaaS/issues/303)
-1. Create one docker container for React website, library microservice for each release
-1. Docker compose for the project - core, services and combined
-1. Publish npm package for react client website on github packages. The env.js will have to be the config variable for the package. The approach is similar to that of [libms package](https://github.com/INTO-CPS-Association/DTaaS/pkgs/npm/libms).
+1. Please see the assigned issues on [project page](https://github.com/orgs/INTO-CPS-Association/projects/3/views/1)
+1. Force overwrite of docker images in github actions [issue #854](https://github.com/INTO-CPS-Association/DTaaS/issues/854)
+1. Upgrade dependencies of libms [issue #887](https://github.com/INTO-CPS-Association/DTaaS/issues/887)
+1. Port pre-commit config to Windows [issue #635](https://github.com/INTO-CPS-Association/DTaaS/issues/635)
+1. Rename variables in docker installation [issue #748](https://github.com/INTO-CPS-Association/DTaaS/issues/748)
+1. Validate react website configuration [issue #658](https://github.com/INTO-CPS-Association/DTaaS/issues/658)
+1. Host DTaaS application on different ports and basepaths [issue #750](https://github.com/INTO-CPS-Association/DTaaS/issues/750)
+1. Docker compose for the project - services and combined
+1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) to take care of [open issues](https://github.com/INTO-CPS-Association/DTaaS/wiki/Long-term-Themes#ml-workspace)
 1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
-1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
 1. Benchmark the performance of docker containers
-1. Build docker stacks for different containers needed by the project
-1. Create [vagrant](https://www.vagrantup.com/) virtual machine for the project
