@@ -56,4 +56,3 @@
 ## Other priorities
 
 * Integrate **Thingsboard** and **thingsboard-gateway** into the DTaaS. Prefer these two over Eclipse Ditto / Hono.
-* Cloudcmd that is integrated into **libms** npm package does not work on Windows because of the path issues. Find an alternative for lightweight file server.
