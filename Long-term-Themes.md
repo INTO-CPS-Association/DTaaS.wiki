@@ -1,7 +1,7 @@
 ## Target Features by 1-Nov-2024
 
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, and uninstall. Python frameworks to be used for the CLI.
 1. Gitlab DevOps mode - execute, manage and create modes
+1. Integrate gitlab runner into installation setup
 1. Runner
     1. Only permitted commands
     1. Make runner package cross-platform (see issue #637)[https://github.com/INTO-CPS-Association/DTaaS/issues/637]
@@ -15,10 +15,11 @@
 1. ~~docker compose for both developers and users.~~ (done)
 1. ~~Ten examples of different application domains.~~ (done)
 
-## Target Features by 1-Nov-2024
+## Target Features by 15-Jan-2025
 
+1. Config generation and validation from dtaas pip package.
 1. Fully functional runner client package (use MQTT).
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: backup, and update.
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, uninstall, backup and update. Python frameworks to be used for the CLI.
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
