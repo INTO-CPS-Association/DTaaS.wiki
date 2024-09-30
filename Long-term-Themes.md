@@ -1,18 +1,31 @@
 ## Target Features by 1-Nov-2024
 
-1. Fully functional runner server and client packages.
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: installation, backup, update and uninstall. Python frameworks to be used for the CLI.
-1. JWT-based authentication for lib and runner microservices when run in standalone mode.
-1. Fix all bugs and make all packages cross-platform
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, and uninstall. Python frameworks to be used for the CLI.
+1. Gitlab DevOps mode - execute, manage and create modes
+1. Runner
+    1. Only permitted commands
+    1. Make runner package cross-platform (see issue #637)[https://github.com/INTO-CPS-Association/DTaaS/issues/637]
+    1. JWT-based authentication
+    1. Integrate nanomq
+    1. Async execution and reporting
+    1. Clean up all the child processes
+1. Integrate Gitlab and Github modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
+1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
+1. ~~OAuth protection for all components in complete DTaaS installation.~~ (done)
+1. ~~docker compose for both developers and users.~~ (done)
+1. ~~Ten examples of different application domains.~~ (done)
+
+## Target Features by 1-Nov-2024
+
+1. Fully functional runner client package (use MQTT).
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: backup, and update.
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
-1. ~~OAuth protection for all components in complete DTaaS installation.~~ (done)
-1. ~~docker compose for both developers and users.~~ (done)
-1. ~~Ten examples of different application domains.~~ (done)
+
 
 ## ML Workspace
 
