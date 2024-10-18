@@ -4,7 +4,7 @@
 1. Integrate gitlab runner into installation setup
 1. Runner
     1. Only permitted commands
-    1. Make runner package cross-platform (see issue #637)[https://github.com/INTO-CPS-Association/DTaaS/issues/637]
+    1. Make runner package cross-platform [see issue #637](https://github.com/INTO-CPS-Association/DTaaS/issues/637)
     1. JWT-based authentication
     1. Integrate nanomq
     1. Async execution and reporting
