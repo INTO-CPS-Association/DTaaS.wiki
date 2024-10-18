@@ -15,7 +15,7 @@
 1. ~~docker compose for both developers and users.~~ (done)
 1. ~~Ten examples of different application domains.~~ (done)
 
-## Target Features by 15-Jan-2025
+## Target Features by 15-March-2025
 
 1. Config generation and validation from dtaas pip package.
 1. Fully functional runner client package (use MQTT).
@@ -66,6 +66,10 @@
     * docker compose
     * Kubernetes Helm Chart
 * All installation managed through the python package
+
+## CLI
+
+* Github actions
 
 ## Other priorities
 
