@@ -6,4 +6,5 @@
     1. deploy/docker/LOCALHOST.md
     1. deploy/config
 1. Create Github release
-1. Update documentation to have links to the zip files from the release page
+1. Update documentation
+    1. Replace clone code sections with links to the zip files from the release page
