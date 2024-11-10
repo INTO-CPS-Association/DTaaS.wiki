@@ -30,7 +30,7 @@ Based on feedback from Nick Battle
 
 ## Developer Notes
 
-The instructions and install.sh need to be updated for basepath. All the ml-workspace containers need to have basepath as well.
+Make the installation work for basepath and different ports.
 
 add notes of E2E testing setup (under developer documentation)
 
@@ -39,12 +39,11 @@ Documentation
 
   User
   Examples
-    GUI examples + MQTT from CPSENS
+    DevOps examples + GUI examples + MQTT from CPSENS
 
   Admin
     Cookbook
-      add self-signed / LetsEncrypt certificates. Use of code in ssl/ for installation with self-signed certificates.
-      add or remove TLS certificates to gateway
+      Use of code in ssl/ for installation with self-signed certificates. Compare with mk-cert
 
   FAQ
     - user: download directory from jupyter 
@@ -53,5 +52,4 @@ Documentation
         - lab
           https://stackoverflow.com/questions/61710897/downloads-folder-from-jupyterlab
           https://stackoverflow.com/questions/43042793/download-all-files-in-a-path-on-jupyter-notebook-server
-
 ```
