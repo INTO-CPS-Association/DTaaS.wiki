@@ -17,10 +17,14 @@
     deploy/  
         config: (all the directory)
         docker:
+            certs/ (all directory)
+            dynamic/ (all directory)
             .env.local
             .env.server
             compose.local.yml
+            compose.local.secure.yml
             compose.server.yml
+            compose.server.secure.yml
             conf.server
             LOCALHOST.md
             LOCALHOST.pdf
