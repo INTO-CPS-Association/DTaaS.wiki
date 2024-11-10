@@ -29,7 +29,6 @@
             LOCALHOST.md
             LOCALHOST.pdf
             localhost.png
-            traefik-forward-auth.png
         services: (all the directory)
         vagrant: (all the directory)
 
