@@ -10,7 +10,7 @@
         README.pdf
         users.local.yml
         users.server.yml
-
+        users.server.secure.yml
     README.md
     README.pdf
 
