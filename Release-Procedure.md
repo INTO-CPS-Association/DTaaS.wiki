@@ -15,8 +15,8 @@
     README.pdf
 
     deploy/  
-    config: (all the directory)
-    docker:
+        config: (all the directory)
+        docker:
             .env.local
             .env.server
             compose.local.yml
