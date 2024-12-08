@@ -1,26 +1,24 @@
-## Target Features by 1-Nov-2024
+## Target Features by 1-March-2025
 
-1. Gitlab DevOps mode - execute, manage and create modes
 1. Integrate gitlab runner into installation setup
-1. Runner
-    1. Only permitted commands
+1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
+1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
+1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
+1. Create examples of job and service DTs using DevOps features
+    1. Potentially using runner + nanomq + piston + Apache airflow
+
+## Target Features by 15-June-2025
+
+1. Config generation and validation from dtaas pip package.
+1. Runner server package
+    1. Integrate async execution, reporting and clean up of orphan processes
+    1 Integrate MQTT protocol
     1. Make runner package cross-platform [see issue #637](https://github.com/INTO-CPS-Association/DTaaS/issues/637)
     1. JWT-based authentication
     1. Integrate nanomq
-    1. Async execution and reporting
     1. Clean up all the child processes
-1. Integrate Gitlab and Github modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
-1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
-1. ~~OAuth protection for all components in complete DTaaS installation.~~ (done)
-1. ~~docker compose for both developers and users.~~ (done)
-1. ~~Ten examples of different application domains.~~ (done)
-
-## Target Features by 15-March-2025
-
-1. Config generation and validation from dtaas pip package.
 1. Fully functional runner client package (use MQTT).
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, uninstall, backup and update. Python frameworks to be used for the CLI.
-1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Gitlab compliant GraphQL API for library microservice
@@ -62,14 +60,8 @@
 
 ## Installation
 
-* Complete application released as
-    * docker compose
-    * Kubernetes Helm Chart
+* Complete application released as Kubernetes Helm Chart
 * All installation managed through the python package
-
-## CLI
-
-* Github actions
 
 ## Other priorities
 
