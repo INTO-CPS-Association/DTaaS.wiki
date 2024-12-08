@@ -10,6 +10,7 @@
 ## Target Features by 15-June-2025
 
 1. Config generation and validation from dtaas pip package.
+1. Support git and seaweed modes in libms. Integrate with gitlab for closed loop DevOps execution.
 1. Runner server package
     1. Integrate async execution, reporting and clean up of orphan processes
     1 Integrate MQTT protocol
