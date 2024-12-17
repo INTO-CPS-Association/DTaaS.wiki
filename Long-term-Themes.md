@@ -28,20 +28,26 @@
 
 ## Client Features
 
-* **DT Execute** Tab
+1. **DT Execute** Tab
     * Bring out preview code into stable code base
     * Implement concurrent execution of same DT- write a driver file (to be useful for platform performance measurements)
     * Add UI for concurrent execution
-* **DT Manage** Tab
+1. **DT Manage** Tab
     * Bring out preview code into stable code base
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
     * Delete all versions (i.e. all related tags) when deleting a DT
-* Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-gitlab`. Remember to place it inside `servers/execution/backends/gitlab`.
-* **DT Create** Tab
+1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-gitlab`. Remember to place it inside `servers/execution/backends/gitlab`.
+1. Fix ASCII characters in execution log
+1. **DT Execute** Tab
+    * Provide option to execute a specific version of a DT
+1. **DT Create** Tab
     * Bring out preview code into stable code base
     * Clean up the interface of **DT Assets** (side bar)
-* **File Explorer** on **Workbench**
-    * Add REST API
+1. **File Explorer** on **Workbench**
+    * Uses gitlab backend
+    * Reuse React components of the library page
+    * Add **View** button for exploring directory of an asset
+    * Use **glb viewer** for showing glb files
 
 ## ML Workspace
 
