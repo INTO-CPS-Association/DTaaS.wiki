@@ -26,6 +26,22 @@
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 
+## Client Features
+
+* **DT Execute** Tab
+    * Bring out preview code into stable code base
+    * Implement concurrent execution of same DT- write a driver file (to be useful for platform performance measurements)
+    * Add UI for concurrent execution
+* **DT Manage** Tab
+    * Bring out preview code into stable code base
+    * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
+    * Delete all versions (i.e. all related tags) when deleting a DT
+* Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-gitlab`. Remember to place it inside `servers/execution/backends/gitlab`.
+* **DT Create** Tab
+    * Bring out preview code into stable code base
+    * Clean up the interface of **DT Assets** (side bar)
+* **File Explorer** on **Workbench**
+    * Add REST API
 
 ## ML Workspace
 
