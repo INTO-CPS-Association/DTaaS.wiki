@@ -43,6 +43,10 @@
 1. **DT Create** Tab
     * Bring out preview code into stable code base
     * Clean up the interface of **DT Assets** (side bar)
+1. **DT Configuration** (business logic for **DT Create** and **DT Manage** pages)
+    * Add yaml validator for all the `.gitlab-ci.yml` files
+    * Validate yaml of DT config specific to DTaaS
+    * Convert DT config of DTaaS to `.gitlab-ci.yml` files
 1. **File Explorer** on **Workbench**
     * Uses gitlab backend
     * Reuse React components of the library page
