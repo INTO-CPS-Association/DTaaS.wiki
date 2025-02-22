@@ -1,6 +1,5 @@
 ## Target Features by 1-March-2025
 
-1. Integrate gitlab runner into installation setup
 1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
@@ -90,6 +89,7 @@
 
 * Complete application released as Kubernetes Helm Chart
 * All installation managed through the python package
+* Upgrade Windows installation scripts and fix pre-commit hooks (see [issue 635](https://github.com/INTO-CPS-Association/DTaaS/issues/635) and [PR 635](https://github.com/INTO-CPS-Association/DTaaS/pull/636))
 
 ## Other priorities
 
