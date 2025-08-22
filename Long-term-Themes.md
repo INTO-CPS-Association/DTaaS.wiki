@@ -1,13 +1,10 @@
-## Target Features by 1-March-2025
+## Target Features
 
 1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
 1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
-
-## Target Features by 15-June-2025
-
 1. Config generation and validation from dtaas pip package.
 1. Support git and seaweed modes in libms. Integrate with gitlab for closed loop DevOps execution.
 1. Runner server package
@@ -32,12 +29,15 @@
     * Bring out preview code into stable code base
     * Implement concurrent execution of same DT- write a driver file (to be useful for platform performance measurements)
     * Add UI for concurrent execution
+    * Concurrent execution on
+        * different runners
+        * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
+1. Reconfigure and execute DTs while keeping old history
 1. **DT Manage** Tab
     * Bring out preview code into stable code base
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
     * Delete all versions (i.e. all related tags) when deleting a DT
 1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-gitlab`. Remember to place it inside `servers/execution/backends/gitlab`.
-1. Fix ASCII characters in execution log
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
 1. **DT Create** Tab
