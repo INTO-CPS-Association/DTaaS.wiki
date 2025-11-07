@@ -32,6 +32,7 @@
     * Concurrent execution on
         * different runners
         * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
+    * Download option for execution logs
 1. Reconfigure and execute DTs while keeping old history
 1. **DT Manage** Tab
     * Bring out preview code into stable code base
