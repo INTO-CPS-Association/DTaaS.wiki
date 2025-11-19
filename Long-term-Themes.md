@@ -54,6 +54,21 @@
     * Add **View** button for exploring directory of an asset
     * Use **glb viewer** for showing glb files
 
+## CLI Features
+
+1. Add compose and `dtaas.toml` files in `cli` package. See[this example](https://github.com/INTO-CPS-Association/simulation-bridge/blob/main/pyproject.toml#L11). Use these for generating the required files. Give a template config to use with the command `dtaas admin [-c | --config] [install | uninstall | status] `.
+1. Use single compose file with different profiles. Use yaml [anchors, aliases and extensions](https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd) to remove duplication.
+1. Update help text with emoji and examples.
+1. Manage config file with 
+   ```
+   dtaas admin config generate [--output FILE]
+   dtaas admin config validate [FILE]
+   dtaas admin config show
+   ```
+   The client, compose, forward-auth, service configs need to be generated and validated.
+1. Replace sub-process based user management with [python on whales](https://gabrieldemarmiesse.github.io/python-on-whales/sub-commands/compose/)
+**Note**: The CLI follows design principles of [azure CLI](https://learn.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest), suggestions from [CLI guidelines](https://clig.dev/) and [12 factor CLI apps](https://www.charlesreid1.com/wiki/12_Factor_CLI_Apps).
+
 ## ML Workspace
 
 * Rebuild the docker image using the latest forks so that
