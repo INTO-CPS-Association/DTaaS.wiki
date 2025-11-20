@@ -66,6 +66,7 @@
    dtaas admin config show
    ```
    The client, compose, forward-auth, service configs need to be generated and validated.
+1. Use Gitlab API to create / delete new users.
 1. Replace sub-process based user management with [python on whales](https://gabrieldemarmiesse.github.io/python-on-whales/sub-commands/compose/)
 
 **Note**: The CLI follows design principles of [azure CLI](https://learn.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest), suggestions from [CLI guidelines](https://clig.dev/) and [12 factor CLI apps](https://www.charlesreid1.com/wiki/12_Factor_CLI_Apps).
