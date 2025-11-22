@@ -26,19 +26,17 @@
 ## Client Features
 
 1. **DT Execute** Tab
-    * Bring out preview code into stable code base
-    * Implement concurrent execution of same DT- write a driver file (to be useful for platform performance measurements)
-    * Add UI for concurrent execution
     * Concurrent execution on
         * different runners
         * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
     * Download option for execution logs
+    * Implement concurrent execution of same DT - write a driver file (to be useful for platform performance measurements)
 1. Reconfigure and execute DTs while keeping old history
 1. **DT Manage** Tab
     * Bring out preview code into stable code base
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
     * Delete all versions (i.e. all related tags) when deleting a DT
-1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-gitlab`. Remember to place it inside `servers/execution/backends/gitlab`.
+1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/automation`.
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
 1. **DT Create** Tab
