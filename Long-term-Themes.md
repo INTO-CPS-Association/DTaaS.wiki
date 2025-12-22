@@ -26,17 +26,19 @@
 ## Client Features
 
 1. **DT Execute** Tab
-    * Implement concurrent execution of same DT - write a driver file (to be useful for platform performance measurements)
+    * Implement driver file for collecting performance measurements of concurrent execution of same and different DTs
 1. **DT Manage** Tab
     * Bring out preview code into stable code base
-    * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
-    * Delete all versions (i.e. all related tags) when deleting a DT
 1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/automation`.
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
 1. **DT Create** Tab
+    * Bring out `preview/route/digitaltwins/editor` code into stable code base
     * Bring out preview code into stable code base
     * Clean up the interface of **DT Assets** (side bar)
+1. **DT Manage** Tab
+    * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
+    * Delete all versions (i.e. all related tags) when deleting a DT
 1. **DT Execute** Tab
     * Concurrent execution on
         * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
