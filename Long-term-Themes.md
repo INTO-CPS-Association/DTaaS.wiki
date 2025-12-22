@@ -26,12 +26,7 @@
 ## Client Features
 
 1. **DT Execute** Tab
-    * Concurrent execution on
-        * different runners
-        * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
-    * Download option for execution logs
     * Implement concurrent execution of same DT - write a driver file (to be useful for platform performance measurements)
-1. Reconfigure and execute DTs while keeping old history
 1. **DT Manage** Tab
     * Bring out preview code into stable code base
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
@@ -42,6 +37,10 @@
 1. **DT Create** Tab
     * Bring out preview code into stable code base
     * Clean up the interface of **DT Assets** (side bar)
+1. **DT Execute** Tab
+    * Concurrent execution on
+        * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
+    * Download option for execution logs
 1. **DT Configuration** (business logic for **DT Create** and **DT Manage** pages)
     * Add yaml validator for all the `.gitlab-ci.yml` files
     * Validate yaml of DT config specific to DTaaS
