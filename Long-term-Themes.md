@@ -1,7 +1,6 @@
 ## Target Features
 
 1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
-1. Kasm Ubuntu-based docker container with five services: terminal, file server (cloudcmd), VSCode server, Jupyter Lab, and VNC. These are to be used as user workspaces.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
@@ -60,7 +59,7 @@
 1. Put all the required compose files in `templates/cli` directory and add it to the installation package.
 1. Add the `tls=true` field to select appropriate compose files. The `server-dns=localhost` to distinguish production or localhost installations. Users don't need to select a compose file. CLI can select the right one. 
 1. Use single compose file with different profiles. Use yaml [anchors, aliases and extensions](https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd) to remove duplication. This idea is applicable to compose files in other parts of the code base as well.
-1. Put in all the required installation files (`deploy/docker`, `deploy/config` and `deploy/services`) in templates directory of the CLI.
+1. Put in all the required installation files (`deploy/docker`, `deploy/config` and `deploy/services`) in templates directory of the CLI. Use [copier](https://copier.readthedocs.io/en/stable/) for managing template copies.
 1. Manage config file with 
    ```
    dtaas admin config generate [--output FILE]
