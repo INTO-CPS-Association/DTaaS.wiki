@@ -79,21 +79,6 @@ Give a template config to use with the command `dtaas admin [-c | --config] [ins
 
 **Note**: The CLI follows design principles of [azure CLI](https://learn.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest), suggestions from [CLI guidelines](https://clig.dev/) and [12 factor CLI apps](https://www.charlesreid1.com/wiki/12_Factor_CLI_Apps).
 
-## ML Workspace
-
-* Rebuild the docker image using the latest forks so that
-    - the library are updated
-    - use the slim version of ML workspace images to see if the problems are less
-    - to only include Terminal, VS Code, Jupyter Lab, Jupyter Notebook (with required libraries, kernels reinstalled)
-* Problems seen so far (only with ml-workspace but not with ml-workspace-minimal):
-    - the docker container loses network connectivity after three days (this is not the case on vagrant machines)
-    - the terminal tool doesn't seem to have the ability to refresh itself. If there is an issue, the only solution is to close and reopen the terminal from "open tools" drop down of notebook
-    - terminal app does not show at all after some time: terminal always comes if it is open from drop-down menu of Jupyter Notebook, but not as a direct link.
-* ml-workspace-minimal only slows down after ten days or so.
-    * The completed processes within docker containers become zombies (defunct state). This is because of the absence of init service within docker containers which usually cleans up the zombie process.
-* Tools that must run in the new container are: [Prosys OPC-UA server](https://www.prosysopc.com/opcua/apps/JavaServer/dist/5.4.6-148/prosys-opc-ua-simulation-server-linux-x64-5.4.6-148.sh), GNU Octave 8.4
-* Add Jupyter debuggers and most useful VSCode server extensions in the docker image
-* Build docker stacks for different workspace container images needed by the users
 
 ## Gitlab
 
@@ -104,8 +89,6 @@ Give a template config to use with the command `dtaas admin [-c | --config] [ins
 
 * Secure folders for all user folders. Generate security keys and use them to encrypt user folders on the server. Only users with their keys can see the files but no one else can.
 * Provide SSH access to user workspaces. Users can complete the development on their desktops and then push assets to user workspace (use TCP proxy servers - HA Proxy or Traefik)
-* Use port access feature of ml-workspace to provide access to different DT Runners running in user workspace.
-* Create skeleton OAuth server (using authentik) for setting up authentication server to be used for 1) tests and 2) simpler local installation scenarios
 
 ## Documentation
 
