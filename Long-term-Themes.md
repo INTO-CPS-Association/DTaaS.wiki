@@ -1,11 +1,13 @@
 ## Target Features
 
-1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
 1. Config generation and validation from dtaas pip package.
-1. Support git and seaweed modes in libms. Integrate with gitlab for closed loop DevOps execution.
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, uninstall, backup and update. Python frameworks to be used for the CLI.
+1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
+1. Support S3, git and seaweed modes in libms. Integrate with gitlab for closed loop DevOps execution.
+1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
 1. Runner server package
     1. Integrate async execution, reporting and clean up of orphan processes
     1 Integrate MQTT protocol
@@ -14,13 +16,15 @@
     1. Integrate nanomq
     1. Clean up all the child processes
 1. Fully functional runner client package (use MQTT).
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, uninstall, backup and update. Python frameworks to be used for the CLI.
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
-1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Use [Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API) to collect metrics especially from react client website. However, make it optional first at the admin level and second at the user level. User must have a choice for GDPR compliance.
+1. Explore container candidates for lightweight oauth server ([Ory](https://www.ory.com/open-source), [oauth2-proxy](https://oauth2-proxy.github.io/oauth2-proxy/), [casdoor](https://github.com/casdoor/casdoor), [oidc-server-mock](https://github.com/Soluto/oidc-server-mock), [listing](https://oauth.net/code/))
+    * can also use lightweight servers such as [node-oidc-server](https://github.com/panva/node-oidc-provider), [node-oauth2-server](https://github.com/node-oauth/node-oauth2-server), [node-oauth-server](https://github.com/oauthjs/node-oauth2-server) - a bit outdated
+1. Upgrade container images in DTaaS docker installation
+1. Make DTaaS multi-architecture / platform
 
 ## Client Features
 
