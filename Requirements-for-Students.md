@@ -1,5 +1,18 @@
 This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
 
+## DTaaS CLI
+
+1. Adding setup for reading configuration from ____ and generating client, docker compose and traefik forward-auth config files
+1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
+1. Release DTaaS application via CLI python package
+
+## DTaaS Services CLI
+
+1. Refactor code (ongoing)
+1. Integrate Gitlab
+1. Add users to MongoDB and PostgreSQL
+1. Move templates into CLI and remove unused code from parent directory of CLI (only `runner` directory remains)
+
 ## Website frontend for DTaaS Platform
 
 1. Add logger
