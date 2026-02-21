@@ -2,6 +2,7 @@ This is page is written from the software development perspective. Your official
 
 ## DTaaS CLI
 
+1. Add pyright and other quality checks
 1. Adding setup for reading configuration from ____ and generating client, docker compose and traefik forward-auth config files
 1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
 1. Release DTaaS application via CLI python package
@@ -9,6 +10,7 @@ This is page is written from the software development perspective. Your official
 ## DTaaS Services CLI
 
 1. Refactor code (ongoing)
+1. Add pyright and other quality checks
 1. Integrate Gitlab
 1. Add users to MongoDB and PostgreSQL
 1. Move templates into CLI and remove unused code from parent directory of CLI (only `runner` directory remains)
@@ -42,6 +44,5 @@ This is page is written from the software development perspective. Your official
 1. Create [vagrant](https://www.vagrantup.com/) or Virtualbox virtual machine for the project
 1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
 1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
-1. Set [resource constraints](https://docs.docker.com/compose/compose-file/05-services/) on containers to support more users
 1. Benchmark the performance of docker containers
 1. Build docker stacks for different containers needed by the project
