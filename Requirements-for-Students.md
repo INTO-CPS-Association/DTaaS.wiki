@@ -12,6 +12,7 @@ This is page is written from the software development perspective. Your official
 1. Refactor code (ongoing)
 1. Add pyright and other quality checks
 1. Integrate Gitlab
+1. Reset passwords for admin users
 1. Add users to MongoDB and PostgreSQL
 1. Move templates into CLI and remove unused code from parent directory of CLI (only `runner` directory remains)
 
