@@ -88,7 +88,8 @@ Give a template config to use with the command `dtaas admin [-c | --config] [ins
 ## Security
 
 * Secure folders for all user folders. Generate security keys and use them to encrypt user folders on the server. Only users with their keys can see the files but no one else can.
-* Provide SSH access to user workspaces. Users can complete the development on their desktops and then push assets to user workspace (use TCP proxy servers - HA Proxy or Traefik)
+* Provide SSH access to user workspaces. Users can complete the development on their desktops and then push assets to user workspace (use TCP proxy servers - HA Proxy or Traefik). Perhaps a lightweight DTaaS (git) agent on user desktops can push the assets to gitlab which are then auto-downloaded into the user workspace.
+* Migrate npm publish of GitHub Actions to [trusted publishing](https://docs.npmjs.com/trusted-publishers)
 
 ## Documentation
 
