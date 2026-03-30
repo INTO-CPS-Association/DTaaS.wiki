@@ -1,5 +1,3 @@
-# Platform Services v0.2
-
 The *dtaas-services *CLI** is a command-line tool for managing DTaaS platform services including MongoDB,
 InfluxDB, RabbitMQ, and Grafana.
 
