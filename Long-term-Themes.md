@@ -1,5 +1,8 @@
 ## Target Features
 
+1. Use [Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API) to collect metrics especially from react client website. However, make it optional first at the admin level and second at the user level. User must have a choice for GDPR compliance.
+1. Make DTaaS multi-architecture / platform
+1. Replace traefik forward-auth with oauth-keeper
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
@@ -20,24 +23,15 @@
 1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
-1. Use [Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API) to collect metrics especially from react client website. However, make it optional first at the admin level and second at the user level. User must have a choice for GDPR compliance.
-1. Explore container candidates for lightweight oauth server ([Ory](https://www.ory.com/open-source), [oauth2-proxy](https://oauth2-proxy.github.io/oauth2-proxy/), [casdoor](https://github.com/casdoor/casdoor), [oidc-server-mock](https://github.com/Soluto/oidc-server-mock), [listing](https://oauth.net/code/))
-    * can also use lightweight servers such as [node-oidc-server](https://github.com/panva/node-oidc-provider), [node-oauth2-server](https://github.com/node-oauth/node-oauth2-server), [node-oauth-server](https://github.com/oauthjs/node-oauth2-server) - a bit outdated
-1. Upgrade container images in DTaaS docker installation
-1. Make DTaaS multi-architecture / platform
 
 ## Client Features
 
 1. **DT Execute** Tab
     * Implement driver file for collecting performance measurements of concurrent execution of same and different DTs
-1. **DT Manage** Tab
-    * Bring out preview code into stable code base
 1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/automation`.
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
 1. **DT Create** Tab
-    * Bring out `preview/route/digitaltwins/editor` code into stable code base
-    * Bring out preview code into stable code base
     * Clean up the interface of **DT Assets** (side bar)
 1. **DT Manage** Tab
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
