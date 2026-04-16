@@ -12,6 +12,8 @@ This is page is written from the software development perspective. Your official
 
 1. Add users to MongoDB and PostgreSQL
 1. Add publish step to GitHub Actions
+1. Add redirect host URLs and scopes for each GitLab OAuth client registrations.
+1. GitLab OAuth integration for Thingsboard, Grafana
 
 ## Website frontend for DTaaS Platform
 
