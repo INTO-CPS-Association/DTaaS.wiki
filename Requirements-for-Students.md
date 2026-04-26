@@ -10,16 +10,16 @@ This is page is written from the software development perspective. Your official
 
 ## DTaaS Services CLI
 
-1. Add users to MongoDB and PostgreSQL
-1. Add publish step to GitHub Actions
+1. Fix publish step to GitHub Actions
 1. Add redirect host URLs and scopes for each GitLab OAuth client registrations.
 1. GitLab OAuth integration for Thingsboard, Grafana
+1. Migrate user addition from docker command execution to API calls
 
 ## Website frontend for DTaaS Platform
 
 1. Add logger
 1. Update profile based on OAuth details
-1. A working OAuth server to be for the project. Useful for tests of client and traefik-forward auth. Use either [node-oidc-provider](https://github.com/panva/node-oidc-provider) or Python [authlib](https://github.com/lepture/authlib)
+1. A working OAuth server to be for testing project. Useful for tests of client and traefik-forward auth. Use either [node-oidc-provider](https://github.com/panva/node-oidc-provider) or Python [authlib](https://github.com/lepture/authlib). It might be best to just use Dex IdP.
 1. Reuse the state upon page refresh in the same tab or a different tab
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Make the react website work for single default user without authentication
@@ -41,8 +41,5 @@ This is page is written from the software development perspective. Your official
 
 ## Execution Infrastructure
 
-1. Create [vagrant](https://www.vagrantup.com/) or Virtualbox virtual machine for the project
-1. Rebuild [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop) for multi-user environment
-1. Replace [ml-workspace-minimal](https://hub.docker.com/r/mltooling/ml-workspace-minimal) with [kasmweb/desktop:1.11.0](https://hub.docker.com/r/kasmweb/desktop)
 1. Benchmark the performance of docker containers
 1. Build docker stacks for different containers needed by the project
