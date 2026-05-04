@@ -2,8 +2,6 @@ This is page is written from the software development perspective. Your official
 
 ## DTaaS CLI
 
-1. Upgrade pip packages
-1. Add pyright and other quality checks
 1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
 1. Adding setup for reading configuration from ____ and generating client, docker compose and traefik forward-auth config files
 1. Release DTaaS application via CLI python package
