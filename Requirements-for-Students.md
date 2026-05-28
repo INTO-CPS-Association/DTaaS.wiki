@@ -8,8 +8,6 @@ This is page is written from the software development perspective. Your official
 
 ## DTaaS Services CLI
 
-1. Fix publish step to GitHub Actions
-1. Add redirect host URLs and scopes for each GitLab OAuth client registrations.
 1. GitLab OAuth integration for Thingsboard, Grafana
 1. Migrate user addition from docker command execution to API calls
 
