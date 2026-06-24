@@ -26,16 +26,14 @@
 
 ## Client Features
 
-1. **DT Execute** Tab
-    * Implement driver file for collecting performance measurements of concurrent execution of same and different DTs
 1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/automation`.
+1. **DT Manage** Tab
+    * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
+    * Delete all versions (i.e. all related tags) when deleting a DT
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
 1. **DT Create** Tab
     * Clean up the interface of **DT Assets** (side bar)
-1. **DT Manage** Tab
-    * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
-    * Delete all versions (i.e. all related tags) when deleting a DT
 1. **DT Execute** Tab
     * Concurrent execution on
         * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
@@ -82,14 +80,12 @@ Give a template config to use with the command `dtaas admin [-c | --config] [ins
 
 ## Documentation
 
-* The markdown to html is good, but not markdown to html to pdf. The mathematical expressions are missing from the pdf documentation. The notices/warnings/tips etc. are not rendered correctly as well.
+* The markdown to html is good, but not markdown to html to pdf. The mathematical expressions are missing from the pdf documentation. The notices/warnings/tips etc. are not rendered correctly as well. Use pandoc for pdf generation
 
 ## Installation
 
 * Complete application released as Kubernetes Helm Chart
-* All installation managed through the python package
-* Upgrade Windows installation scripts and fix pre-commit hooks (see [issue 635](https://github.com/INTO-CPS-Association/DTaaS/issues/635) and [PR 635](https://github.com/INTO-CPS-Association/DTaaS/pull/636))
 
 ## Other priorities
 
-* Integrate **Thingsboard** and **thingsboard-gateway** into the DTaaS. Prefer these two over Eclipse Ditto / Hono.
+* Fix pre-commit hooks (see [issue 635](https://github.com/INTO-CPS-Association/DTaaS/issues/635) and [PR 635](https://github.com/INTO-CPS-Association/DTaaS/pull/636))
