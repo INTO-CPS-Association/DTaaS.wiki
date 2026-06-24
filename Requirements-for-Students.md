@@ -3,11 +3,14 @@ This is page is written from the software development perspective. Your official
 ## DTaaS CLI
 
 1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
-1. Adding setup for reading configuration from ____ and generating client, docker compose and traefik forward-auth config files
-1. Release DTaaS application via CLI python package
+1. Add service version numbers (ex: `intocps/dtaas-web:1.1.0`) into dtaas.toml and make `dtaas admin upgrade`
+1. Create gitlab project for new users
 
 ## DTaaS Services CLI
 
+1. Update TLS certs
+1. Backup and upgrade services
+1. Create gitlab project for new users
 1. GitLab OAuth integration for Thingsboard, Grafana
 1. Migrate user addition from docker command execution to API calls
 
