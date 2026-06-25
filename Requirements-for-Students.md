@@ -8,7 +8,6 @@ This is page is written from the software development perspective. Your official
 1. Add users with and without resource limits
 1. Update OIDC config for services after install using `dtaas admin update --config`
 
-
 ## DTaaS Services CLI
 
 1. Update TLS certs
