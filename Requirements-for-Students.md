@@ -5,6 +5,8 @@ This is page is written from the software development perspective. Your official
 1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
 1. Add service version numbers (ex: `intocps/dtaas-web:1.1.0`) into dtaas.toml and make `dtaas admin upgrade`
 1. Create gitlab project for new users
+1. Add users with and without resource limits
+
 
 ## DTaaS Services CLI
 
