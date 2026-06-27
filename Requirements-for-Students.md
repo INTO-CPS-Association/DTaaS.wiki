@@ -7,6 +7,23 @@ This is page is written from the software development perspective. Your official
 1. Create gitlab project for new users
 1. Add users with and without resource limits
 1. Update OIDC config for services after install using `dtaas admin update --config`
+1. Multiple iterations are needed for integrated GitLab-based installation
+
+    ```bash
+    (.venv) ➜ dtaas generate-deployment --type secure-server-gitlab --force
+    Warning: 'your_client_id_here' not substituted in config/.env
+    Warning: 'your_random_secret_key_here' not substituted in config/.env
+    Warning: 'your_client_secret_here' not substituted in config/.env
+    TLS certificates copied to certs: fullchain.pem, privkey.pem.
+    Project files for 'secure-server-gitlab' generated successfully
+    ```
+
+    Same observation is true for Keycloak-based installation as well.
+
+1. Use `dtaas admin update` to update the config of client, libms, traefik-forward-auth, traefik services.
+1. Support `dtaas admin status` and `dtaas admin pause` (should this be `stop`)?
+1. Selection of starting users from additional users. If this is not done,
+   the add user is adding multiple containers for the same user
 
 ## DTaaS Services CLI
 
