@@ -26,7 +26,7 @@
 
 ## Client Features
 
-1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/automation`.
+1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/dt-automation`.
 1. **DT Manage** Tab
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
     * Delete all versions (i.e. all related tags) when deleting a DT
