@@ -1,11 +1,10 @@
-This is page is written from the software development perspective. Your official project may have a set of requirements borrowed from different topics.
-
 ## DTaaS CLI
 
-1. Better management of configuration and template files (see [issue](https://github.com/INTO-CPS-Association/DTaaS/issues/1455))
-1. Add service version numbers (ex: `intocps/dtaas-web:1.1.0`) into dtaas.toml and make `dtaas admin upgrade`
 1. Create gitlab project for new users
+1. Update TLS certs
 1. Add users with and without resource limits
+1. Add service version numbers (ex: `intocps/dtaas-web:1.1.0`) into dtaas.toml and make `dtaas admin upgrade`
+1. Use `dtaas admin update --config` to update the config of client, libms, traefik-forward-auth, traefik services.
 1. Multiple iterations are needed for integrated GitLab-based installation
 
     ```bash
@@ -19,7 +18,6 @@ This is page is written from the software development perspective. Your official
 
     Same observation is true for Keycloak-based installation as well.
 
-1. Use `dtaas admin update --config` to update the config of client, libms, traefik-forward-auth, traefik services.
 1. Support `dtaas admin status` and `dtaas admin pause` (should this be `stop`)?
 1. Selection of starting users from additional users. If this is not done,
    the add user is adding multiple containers for the same user
@@ -34,21 +32,11 @@ This is page is written from the software development perspective. Your official
 
 ## Website frontend for DTaaS Platform
 
-1. Add logger
 1. Update profile based on OAuth details
 1. A working OAuth server to be for testing project. Useful for tests of client and traefik-forward auth. Use either [node-oidc-provider](https://github.com/panva/node-oidc-provider) or Python [authlib](https://github.com/lepture/authlib). It might be best to just use Dex IdP.
 1. Reuse the state upon page refresh in the same tab or a different tab
 1. Link visualization notebooks and their outputs on the Digital Twins -> Analyze tab
 1. Make the react website work for single default user without authentication
-
-
-## Visualization Techniques for Digital Twins
-
-1. Convert co-sim notebook to Marimo
-1. Show an editable table in the notebook
-1. Create charts with two y-axes for the same sample data
-1. Export the notebook as html. (These html files will be displayed in website frontend)
-1. Setup an execution script for auto running the notebook
 
 ## Library (Reusable Assets) Microservice for Digital Twin as a Service Platform
 
