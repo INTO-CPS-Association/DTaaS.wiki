@@ -24,6 +24,7 @@
 
 ## DTaaS Services CLI
 
+1. Create gitlab project for new users
 1. Update TLS certs
 1. Backup and upgrade services
 1. Create gitlab project for new users
