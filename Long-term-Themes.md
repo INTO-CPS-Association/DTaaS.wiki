@@ -1,39 +1,32 @@
 ## Target Features
 
-1. Use [Beacon API](https://developer.mozilla.org/en-US/docs/Web/API/Beacon_API) to collect metrics especially from react client website. However, make it optional first at the admin level and second at the user level. User must have a choice for GDPR compliance.
 1. Make DTaaS multi-architecture / platform
 1. Replace traefik forward-auth with oauth-keeper
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
 1. Config generation and validation from dtaas pip package.
-1. Feature complete CLI for admin tasks. Tasks to be taken care of are: install, uninstall, backup and update. Python frameworks to be used for the CLI.
+1. Feature complete CLI for admin tasks. Tasks to be taken care of are: backup and update. Python frameworks to be used for the CLI.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
-1. Support S3, git and seaweed modes in libms. Integrate with gitlab for closed loop DevOps execution.
+1. Support S3, git and seaweed modes in libms / workspace-admin. Integrate with gitlab for closed loop DevOps execution.
 1. Integrate git modes for library microservice. See [discussion #951](https://github.com/INTO-CPS-Association/DTaaS/discussions/951).
 1. Runner server package
     1. Integrate async execution, reporting and clean up of orphan processes
     1 Integrate MQTT protocol
-    1. Make runner package cross-platform [see issue #637](https://github.com/INTO-CPS-Association/DTaaS/issues/637)
     1. JWT-based authentication
     1. Integrate nanomq
     1. Clean up all the child processes
-1. Fully functional runner client package (use MQTT).
 1. Complete code coverage for tests. Feature tests at the top-level of the application.
 1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
-1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 
 ## Client Features
 
-1. Move the typescript code of **DT Manage** and **DT Execute** tabs into an npm package named `@into-cps-association/dt-automation`. Remember to place it inside `servers/execution/dt-automation`.
 1. **DT Manage** Tab
     * Add option to save DT version with **Reconfigure** button; the version information is to be saved as git tag.
     * Delete all versions (i.e. all related tags) when deleting a DT
 1. **DT Execute** Tab
     * Provide option to execute a specific version of a DT
-1. **DT Create** Tab
-    * Clean up the interface of **DT Assets** (side bar)
 1. **DT Execute** Tab
     * Concurrent execution on
         * different backends - Gitlab DevOps and Azure / remote docker daemon / kubernetes / onrender
@@ -52,17 +45,6 @@
 
 1. Update help text with emoji and examples.
 1. Use single compose file with different profiles. Use yaml [anchors, aliases and extensions](https://medium.com/@kinghuang/docker-compose-anchors-aliases-extensions-a1e4105d70bd) to remove duplication. This idea is applicable to compose files in other parts of the code base as well.
-1. Manage config file with 
-   ```
-   dtaas admin config generate [--output FILE]
-   dtaas admin config validate [FILE]
-   dtaas admin config show
-   ```
-   The client, compose, forward-auth, service configs need to be generated and validated.
-
-
-Give a template config to use with the command `dtaas admin [-c | --config] [install | uninstall | status] `.
-1. Use Gitlab API to create / delete new users.
 
 **Note**: The CLI follows design principles of [azure CLI](https://learn.microsoft.com/en-us/cli/azure/reference-index?view=azure-cli-latest), suggestions from [CLI guidelines](https://clig.dev/) and [12 factor CLI apps](https://www.charlesreid1.com/wiki/12_Factor_CLI_Apps).
 
@@ -85,7 +67,3 @@ Give a template config to use with the command `dtaas admin [-c | --config] [ins
 ## Installation
 
 * Complete application released as Kubernetes Helm Chart
-
-## Other priorities
-
-* Fix pre-commit hooks (see [issue 635](https://github.com/INTO-CPS-Association/DTaaS/issues/635) and [PR 635](https://github.com/INTO-CPS-Association/DTaaS/pull/636))
