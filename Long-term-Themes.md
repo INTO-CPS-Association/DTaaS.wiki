@@ -1,10 +1,8 @@
 ## Target Features
 
 1. Replace traefik forward-auth with oauth-keeper
-1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
     1. Potentially using runner + nanomq + piston + Apache airflow
-1. Config generation and validation from dtaas pip package.
 1. Feature complete CLI for admin tasks. Tasks to be taken care of are: backup and update. Python frameworks to be used for the CLI.
 1. Feature complete DT Lifecycle manager and DT Configuration Validator microservices.
 1. Support S3, git and seaweed modes in libms / workspace-admin. Integrate with gitlab for closed loop DevOps execution.
@@ -15,7 +13,7 @@
     1. JWT-based authentication
     1. Integrate nanomq
     1. Clean up all the child processes
-1. Complete code coverage for tests. Feature tests at the top-level of the application.
+1. Feature tests at the top-level of the application.
 1. Gitlab compliant GraphQL API for library microservice
 1. Kubernetes based execution manager. The execution manager should be able to manage DTs running inside docker containers.
 
