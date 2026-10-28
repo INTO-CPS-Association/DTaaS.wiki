@@ -1,6 +1,5 @@
 ## Target Features
 
-1. Make DTaaS multi-architecture / platform
 1. Replace traefik forward-auth with oauth-keeper
 1. Keep support for relative paths in DTs. This means that all of user assets need to be cloned when a DT is executed in DevOps pipeline.
 1. Create examples of job and service DTs using DevOps features
