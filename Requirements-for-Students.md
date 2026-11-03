@@ -2,7 +2,6 @@
 
 1. Create gitlab project for new users
 1. Update TLS certs
-1. Add users with and without resource limits
 1. Add service version numbers (ex: `intocps/dtaas-web:1.1.0`) into dtaas.toml and make `dtaas admin upgrade`
 1. Use `dtaas admin update --config` to update the config of client, libms, traefik-forward-auth, traefik services.
 1. Multiple iterations are needed for integrated GitLab-based installation
@@ -18,7 +17,6 @@
 
     Same observation is true for Keycloak-based installation as well.
 
-1. Support `dtaas admin status` and `dtaas admin pause` (should this be `stop`)?
 1. Selection of starting users from additional users. If this is not done,
    the add user is adding multiple containers for the same user
 
