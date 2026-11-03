@@ -25,7 +25,6 @@
 ## DTaaS Services CLI
 
 1. Create gitlab project for new users
-1. Update TLS certs
 1. Backup and upgrade services
 1. GitLab OAuth integration for Thingsboard, Grafana
 1. Migrate user addition from docker command execution to API calls
